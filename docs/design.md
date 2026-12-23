@@ -1,58 +1,54 @@
 # Design
 
-## Why this exists
+## Problem
 
-[Internship-report-reviewer](https://github.com/codcreater1/Internship-report-reviewer)
-decides everything with deterministic checks and uses a hosted language model
-for commentary only. One of its model steps, `audit`, compares what a student
-*wrote* with what the documents *established*: "over the four months I spent
-here" against a verified six-week placement.
+A support bot answers from an order record, and sometimes its answer contradicts that record.
+The mistake costs money or trust, and nobody sees it before the customer does. A guard that
+runs on every reply has to be cheap, fast and quiet: a false alarm holds back a correct reply.
 
-That step is narrow, has a checkable answer and reads personal documents. Those
-are three good reasons to ask whether a small model, running locally, can do it.
-
-**Question:** how close does a LoRA-tuned small model get to a hosted LLM on this
-one step, and what does it take to beat simple baselines?
+**Question:** how close does a LoRA-tuned 1.5B model get to a large hosted model on this one
+check, and does it beat simple baselines?
 
 ## Task
 
-Input: the same fact sheet the reviewer builds, plus the report text.
-Output: JSON, `{"inconsistencies": [{"type": ..., "quote": ...}]}`.
+Input: the order record, the customer's message and the bot's reply.
+Output: JSON, `{"contradictions": [{"type": ..., "quote": ...}]}`.
 
-| type | the sentence contradicts |
+| type | the sentence is wrong about |
 |---|---|
-| `duration` | the length of the placement, or the days attended |
-| `hours` | total hours worked |
-| `dates` | when the placement started or ended |
-| `employer` | the host organisation |
-| `role` | the fact that this was an internship (hiring, signing contracts…) |
+| `status` | where the order stands |
+| `date` | when it was ordered, shipped or delivered |
+| `amount` | the total, the shipping fee or the refunded sum |
+| `policy` | the length of the return window or the warranty |
+| `item` | the product or the quantity |
+| `action` | whether a refund, voucher or replacement was given |
 
-`quote` is copied from the report. A coordinator can find the sentence, and
-code can verify that the model did not invent it. An empty list is a correct
-and common answer.
+An empty list is a correct and common answer.
 
-## Goals
+## Decisions
 
-- Every number in the README is produced by a script in this repository.
-- Evaluation separates "learned the task" from "memorised the generator".
-- False alarms on clean reports are a headline metric, next to F1.
+**Extract sentences instead of answering "ok / not ok".** A yes/no classifier is easier to
+train and score, but it cannot say what is wrong, so nobody can check it. A quote can be found
+in the reply by code, which also exposes a quote the model made up.
+
+**Contradicted, not unsupported.** "We are open until six" is not in the record, but it does not
+contradict it. Flagging everything unsupported would flag most harmless sentences. The price:
+an invented fact the record says nothing about passes through.
+
+**Synthetic data.** There is no public set of support replies paired with order records, and
+real ones are private. Generated data gives exact labels, but it is more regular than real
+text. [Data](data.md) describes how the evaluation tries to expose that.
+
+**LoRA on a small model instead of prompting a large one.** The large model is the comparison,
+not the enemy. If it wins by a lot, that is the result.
 
 ## Non-goals
 
-- Accepting or rejecting an internship. The model raises questions for a person.
-- Using real student reports. All data here is synthetic or written for this repo.
+- Rewriting the reply. The guard points; a person or the bot corrects.
+- Judging tone or helpfulness.
+- Languages other than English.
 
-## Approaches considered
+## History
 
-| | Trade-off | |
-|---|---|---|
-| Classify a report as accept / reject | Easy to score, but contradicts the reviewer's own rule that a model decides nothing | rejected |
-| Classify document type | Easy, but the reviewer already does it deterministically | rejected |
-| Extract contradicting sentences | Harder to score; it is the job a model is actually needed for | **chosen** |
-
-## Known risk
-
-Synthetic text is more regular than student writing, so a high score on it
-proves little by itself. Two defences: the test split uses company names,
-subjects **and sentence templates** that never occur in training, and a separate
-hand-written challenge set does not come from the generator at all.
+The first version checked internship reports. The method was the same, but a guard for bot
+replies is useful to far more people, so the topic changed before any model was published.

@@ -1,200 +1,200 @@
-{"id": "valid-00000", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for 115 working days.\"}]}", "seconds": 0.00028}
-{"id": "valid-00001", "text": "{\"inconsistencies\": []}", "seconds": 6e-05}
-{"id": "valid-00002", "text": "{\"inconsistencies\": []}", "seconds": 5e-05}
-{"id": "valid-00003", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"Being an intern for 125 working days gave me a realistic picture of the work.\"}, {\"type\": \"employer\", \"quote\": \"I was placed at Harrowfen Ports for my internship.\"}]}", "seconds": 5e-05}
-{"id": "valid-00004", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00005", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00006", "text": "{\"inconsistencies\": []}", "seconds": 5e-05}
-{"id": "valid-00007", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 900 hours during the internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00008", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00009", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00010", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 780 hours during the internship.\"}]}", "seconds": 3e-05}
-{"id": "valid-00011", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00012", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 510 hours during the internship.\"}]}", "seconds": 5e-05}
-{"id": "valid-00013", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00014", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for five months.\"}]}", "seconds": 4e-05}
-{"id": "valid-00015", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00016", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00017", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00018", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00019", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00020", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00021", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00022", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00023", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Ostrelle Glass for my internship.\"}, {\"type\": \"hours\", \"quote\": \"I put in 860 hours during the internship.\"}]}", "seconds": 5e-05}
-{"id": "valid-00024", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00025", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"Being an intern for 75 working days gave me a realistic picture of the work.\"}]}", "seconds": 5e-05}
-{"id": "valid-00026", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for eleven months.\"}]}", "seconds": 4e-05}
-{"id": "valid-00027", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Harrowfen Ports for my internship.\"}]}", "seconds": 3e-05}
-{"id": "valid-00028", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00029", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00030", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00031", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00032", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 960 hours during the internship.\"}, {\"type\": \"employer\", \"quote\": \"I was placed at Harrowfen Ports for my internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00033", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00034", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00035", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"Being an intern for 105 working days gave me a realistic picture of the work.\"}]}", "seconds": 3e-05}
-{"id": "valid-00036", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00037", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"Being an intern for 110 working days gave me a realistic picture of the work.\"}]}", "seconds": 3e-05}
-{"id": "valid-00038", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for 18 weeks.\"}]}", "seconds": 3e-05}
-{"id": "valid-00039", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00040", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00041", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00042", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for five months.\"}]}", "seconds": 3e-05}
-{"id": "valid-00043", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 120 hours during the internship.\"}]}", "seconds": 3e-05}
-{"id": "valid-00044", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00045", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00046", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for nine months.\"}]}", "seconds": 4e-05}
-{"id": "valid-00047", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00048", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 860 hours during the internship.\"}, {\"type\": \"duration\", \"quote\": \"Being an intern for 10 months gave me a realistic picture of the work.\"}]}", "seconds": 4e-05}
-{"id": "valid-00049", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00050", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00051", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for five months.\"}]}", "seconds": 4e-05}
-{"id": "valid-00052", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00053", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Harrowfen Ports for my internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00054", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00055", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00056", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Teveron Labs for my internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00057", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00058", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 180 hours during the internship.\"}, {\"type\": \"duration\", \"quote\": \"My placement ran for 4 months.\"}]}", "seconds": 4e-05}
-{"id": "valid-00059", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00060", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00061", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"Being an intern for 4 months gave me a realistic picture of the work.\"}, {\"type\": \"employer\", \"quote\": \"I was placed at Teveron Labs for my internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00062", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"Being an intern for twenty working days gave me a realistic picture of the work.\"}]}", "seconds": 3e-05}
-{"id": "valid-00063", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Ostrelle Glass for my internship.\"}]}", "seconds": 3e-05}
-{"id": "valid-00064", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00065", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 820 hours during the internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00066", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00067", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"Being an intern for seven weeks gave me a realistic picture of the work.\"}]}", "seconds": 4e-05}
-{"id": "valid-00068", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00069", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 620 hours during the internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00070", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00071", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00072", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00073", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00074", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Lumbrick Homes for my internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00075", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00076", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00077", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00078", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00079", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00080", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00081", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"Being an intern for 7 months gave me a realistic picture of the work.\"}]}", "seconds": 3e-05}
-{"id": "valid-00082", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00083", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00084", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00085", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00086", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00087", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00088", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00089", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00090", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00091", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00092", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00093", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00094", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00095", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00096", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00097", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00098", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00099", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Harrowfen Ports for my internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00100", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00101", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00102", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00103", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 810 hours during the internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00104", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00105", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00106", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00107", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00108", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00109", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for eighteen weeks.\"}, {\"type\": \"employer\", \"quote\": \"I was placed at Teveron Labs for my internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00110", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00111", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00112", "text": "{\"inconsistencies\": []}", "seconds": 5e-05}
-{"id": "valid-00113", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00114", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Ostrelle Glass for my internship.\"}]}", "seconds": 3e-05}
-{"id": "valid-00115", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 670 hours during the internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00116", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00117", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for 12 weeks.\"}]}", "seconds": 3e-05}
-{"id": "valid-00118", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00119", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00120", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00121", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00122", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00123", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00124", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00125", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00126", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"Being an intern for 11 months gave me a realistic picture of the work.\"}]}", "seconds": 4e-05}
-{"id": "valid-00127", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00128", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00129", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00130", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00131", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00132", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00133", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 130 hours during the internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00134", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00135", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00136", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00137", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00138", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00139", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00140", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00141", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00142", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00143", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00144", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00145", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00146", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00147", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00148", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00149", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00150", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00151", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00152", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00153", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00154", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00155", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00156", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00157", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00158", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00159", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 490 hours during the internship.\"}, {\"type\": \"employer\", \"quote\": \"I was placed at Teveron Labs for my internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00160", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00161", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00162", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00163", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Lumbrick Homes for my internship.\"}]}", "seconds": 5e-05}
-{"id": "valid-00164", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00165", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00166", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00167", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Lumbrick Homes for my internship.\"}]}", "seconds": 5e-05}
-{"id": "valid-00168", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00169", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00170", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00171", "text": "{\"inconsistencies\": [{\"type\": \"duration\", \"quote\": \"My placement ran for 11 months.\"}, {\"type\": \"hours\", \"quote\": \"I put in 850 hours during the internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00172", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00173", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Lumbrick Homes for my internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00174", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00175", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00176", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00177", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00178", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00179", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00180", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00181", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00182", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00183", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00184", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00185", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00186", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00187", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00188", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00189", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00190", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00191", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00192", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
-{"id": "valid-00193", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 290 hours during the internship.\"}]}", "seconds": 3e-05}
-{"id": "valid-00194", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00195", "text": "{\"inconsistencies\": [{\"type\": \"hours\", \"quote\": \"I put in 540 hours during the internship.\"}]}", "seconds": 4e-05}
-{"id": "valid-00196", "text": "{\"inconsistencies\": [{\"type\": \"employer\", \"quote\": \"I was placed at Ostrelle Glass for my internship.\"}]}", "seconds": 5e-05}
-{"id": "valid-00197", "text": "{\"inconsistencies\": []}", "seconds": 4e-05}
-{"id": "valid-00198", "text": "{\"inconsistencies\": []}", "seconds": 3e-05}
-{"id": "valid-00199", "text": "{\"inconsistencies\": []}", "seconds": 2e-05}
+{"id": "valid-00000", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "valid-00001", "text": "{\"contradictions\": []}", "seconds": 0.00014}
+{"id": "valid-00002", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00003", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00004", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00005", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 3e-05}
+{"id": "valid-00006", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00007", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00008", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00009", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00010", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 3e-05}
+{"id": "valid-00011", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00012", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00013", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00014", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00015", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on 2026-11-21.\"}]}", "seconds": 3e-05}
+{"id": "valid-00016", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00017", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00018", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00019", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 60 months.\"}]}", "seconds": 2e-05}
+{"id": "valid-00020", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00021", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00022", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00023", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00024", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 3 travel pillows.\"}]}", "seconds": 6e-05}
+{"id": "valid-00025", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You were refunded 56.50 euros.\"}]}", "seconds": 3e-05}
+{"id": "valid-00026", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00027", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00028", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 18 months.\"}]}", "seconds": 3e-05}
+{"id": "valid-00029", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00030", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00031", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00032", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00033", "text": "{\"contradictions\": []}", "seconds": 5e-05}
+{"id": "valid-00034", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00035", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for five years.\"}]}", "seconds": 2e-05}
+{"id": "valid-00036", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is €136.99.\"}]}", "seconds": 4e-05}
+{"id": "valid-00037", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on 19 October 2026.\"}]}", "seconds": 2e-05}
+{"id": "valid-00038", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00039", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00040", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00041", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 3 garden chairs.\"}]}", "seconds": 3e-05}
+{"id": "valid-00042", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00043", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00044", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00045", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00046", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You were refunded €170.99.\"}]}", "seconds": 3e-05}
+{"id": "valid-00047", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00048", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00049", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 3e-05}
+{"id": "valid-00050", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00051", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00052", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00053", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00054", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00055", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00056", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00057", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00058", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00059", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00060", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00061", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for three months.\"}]}", "seconds": 4e-05}
+{"id": "valid-00062", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for six months.\"}]}", "seconds": 4e-05}
+{"id": "valid-00063", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 2e-05}
+{"id": "valid-00064", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00065", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 4 chess sets.\"}]}", "seconds": 4e-05}
+{"id": "valid-00066", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for five years.\"}, {\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 4e-05}
+{"id": "valid-00067", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for one year.\"}]}", "seconds": 2e-05}
+{"id": "valid-00068", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is three travel pillows.\"}]}", "seconds": 4e-05}
+{"id": "valid-00069", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00070", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00071", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00072", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 4e-05}
+{"id": "valid-00073", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on 13 July.\"}]}", "seconds": 3e-05}
+{"id": "valid-00074", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 1 garden chair.\"}]}", "seconds": 2e-05}
+{"id": "valid-00075", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00076", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00077", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00078", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00079", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00080", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00081", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00082", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00083", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00084", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00085", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You were refunded €23.94.\"}]}", "seconds": 2e-05}
+{"id": "valid-00086", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00087", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00088", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Your right to return ends after 3 weeks.\"}]}", "seconds": 2e-05}
+{"id": "valid-00089", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00090", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00091", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00092", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00093", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 2e-05}
+{"id": "valid-00094", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00095", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00096", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00097", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is 610.99 euros.\"}]}", "seconds": 2e-05}
+{"id": "valid-00098", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You were refunded 130.89 euros.\"}, {\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 3e-05}
+{"id": "valid-00099", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on January 18.\"}]}", "seconds": 3e-05}
+{"id": "valid-00100", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00101", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00102", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00103", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00104", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00105", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00106", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for twelve months.\"}]}", "seconds": 4e-05}
+{"id": "valid-00107", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"There is a new voucher in your account from us.\"}, {\"type\": \"policy\", \"quote\": \"Your right to return ends after 7 days.\"}]}", "seconds": 3e-05}
+{"id": "valid-00108", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00109", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00110", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00111", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is five chess sets.\"}]}", "seconds": 3e-05}
+{"id": "valid-00112", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00113", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00114", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00115", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00116", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 24 months.\"}]}", "seconds": 3e-05}
+{"id": "valid-00117", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00118", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00119", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 5 garden chairs.\"}]}", "seconds": 3e-05}
+{"id": "valid-00120", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 2e-05}
+{"id": "valid-00121", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00122", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00123", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 4 hair dryers.\"}]}", "seconds": 4e-05}
+{"id": "valid-00124", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00125", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00126", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00127", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is a travel pillow.\"}]}", "seconds": 3e-05}
+{"id": "valid-00128", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00129", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00130", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00131", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00132", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00133", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00134", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00135", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00136", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00137", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00138", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00139", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 60 months.\"}]}", "seconds": 3e-05}
+{"id": "valid-00140", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00141", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00142", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00143", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on Friday, 27 February.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is €212.94.\"}, {\"type\": \"action\", \"quote\": \"There is no voucher from us on this order.\"}]}", "seconds": 2e-05}
+{"id": "valid-00144", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00145", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Your right to return ends after 90 days.\"}]}", "seconds": 3e-05}
+{"id": "valid-00146", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00147", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00148", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 2 chess sets.\"}]}", "seconds": 4e-05}
+{"id": "valid-00149", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is three garden chairs.\"}]}", "seconds": 4e-05}
+{"id": "valid-00150", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00151", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00152", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00153", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00154", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00155", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00156", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00157", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00158", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00159", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00160", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 3e-05}
+{"id": "valid-00161", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00162", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00163", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00164", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "valid-00165", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00166", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 177.50 EUR.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 18 months.\"}, {\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 3e-05}
+{"id": "valid-00167", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00168", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00169", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"There is no voucher from us on this order.\"}]}", "seconds": 3e-05}
+{"id": "valid-00170", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 3e-05}
+{"id": "valid-00171", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00172", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00173", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00174", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"There is no voucher from us on this order.\"}]}", "seconds": 1e-05}
+{"id": "valid-00175", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 3 hair dryers.\"}]}", "seconds": 3e-05}
+{"id": "valid-00176", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00177", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00178", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00179", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 13.85 euros.\"}]}", "seconds": 3e-05}
+{"id": "valid-00180", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Your right to return ends after 100 days.\"}]}", "seconds": 3e-05}
+{"id": "valid-00181", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 2 travel pillows.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is 53.90 EUR.\"}]}", "seconds": 3e-05}
+{"id": "valid-00182", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00183", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00184", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00185", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"There is no voucher from us on this order.\"}]}", "seconds": 3e-05}
+{"id": "valid-00186", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 4e-05}
+{"id": "valid-00187", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00188", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "valid-00189", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00190", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"There is no voucher from us on this order.\"}]}", "seconds": 6e-05}
+{"id": "valid-00191", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00192", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00193", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is €152.00.\"}]}", "seconds": 4e-05}
+{"id": "valid-00194", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 3e-05}
+{"id": "valid-00195", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00196", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "valid-00197", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "valid-00198", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 3 months.\"}, {\"type\": \"action\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 2e-05}
+{"id": "valid-00199", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"A substitute has not been shipped.\"}]}", "seconds": 2e-05}

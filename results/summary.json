@@ -1,94 +1,106 @@
 {
   "valid": {
     "rules": {
-      "reports": 200,
-      "precision": 1.0,
-      "recall": 0.346,
-      "f1": 0.514,
+      "replies": 200,
+      "precision": 0.783,
+      "recall": 0.333,
+      "f1": 0.468,
       "f1_95ci": [
-        0.424,
-        0.583
+        0.387,
+        0.541
       ],
-      "f1_ignoring_type": 0.514,
-      "false_alarm_rate": 0.0,
+      "f1_ignoring_type": 0.485,
+      "false_alarm_rate": 0.062,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
-        "duration": {
-          "precision": 1.0,
-          "recall": 0.7,
-          "f1": 0.824,
-          "gold": 30
-        },
-        "hours": {
-          "precision": 1.0,
-          "recall": 0.486,
-          "f1": 0.654,
-          "gold": 35
-        },
-        "dates": {
+        "status": {
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
-          "gold": 38
+          "gold": 26
         },
-        "employer": {
+        "date": {
           "precision": 1.0,
-          "recall": 0.567,
-          "f1": 0.723,
+          "recall": 0.167,
+          "f1": 0.286,
           "gold": 30
         },
-        "role": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
+        "amount": {
+          "precision": 1.0,
+          "recall": 0.407,
+          "f1": 0.579,
+          "gold": 27
+        },
+        "policy": {
+          "precision": 1.0,
+          "recall": 0.516,
+          "f1": 0.681,
+          "gold": 31
+        },
+        "item": {
+          "precision": 1.0,
+          "recall": 0.591,
+          "f1": 0.743,
+          "gold": 22
+        },
+        "action": {
+          "precision": 1.0,
+          "recall": 0.346,
+          "f1": 0.514,
           "gold": 26
         }
       },
       "median_seconds": 0.0
     },
     "tfidf": {
-      "reports": 200,
-      "precision": 0.216,
-      "recall": 0.686,
-      "f1": 0.329,
+      "replies": 200,
+      "precision": 0.251,
+      "recall": 0.42,
+      "f1": 0.314,
       "f1_95ci": [
-        0.281,
-        0.375
+        0.255,
+        0.371
       ],
-      "f1_ignoring_type": 0.368,
-      "false_alarm_rate": 0.934,
+      "f1_ignoring_type": 0.383,
+      "false_alarm_rate": 0.688,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
-        "duration": {
-          "precision": 0.262,
-          "recall": 0.567,
-          "f1": 0.358,
+        "status": {
+          "precision": 0.357,
+          "recall": 0.192,
+          "f1": 0.25,
+          "gold": 26
+        },
+        "date": {
+          "precision": 0.259,
+          "recall": 0.733,
+          "f1": 0.383,
           "gold": 30
         },
-        "hours": {
-          "precision": 0.547,
-          "recall": 1.0,
-          "f1": 0.707,
-          "gold": 35
+        "amount": {
+          "precision": 0.185,
+          "recall": 0.444,
+          "f1": 0.261,
+          "gold": 27
         },
-        "dates": {
-          "precision": 0.383,
-          "recall": 0.816,
-          "f1": 0.521,
-          "gold": 38
+        "policy": {
+          "precision": 0.4,
+          "recall": 0.516,
+          "f1": 0.451,
+          "gold": 31
         },
-        "employer": {
-          "precision": 0.081,
-          "recall": 0.567,
-          "f1": 0.141,
-          "gold": 30
+        "item": {
+          "precision": 0.194,
+          "recall": 0.591,
+          "f1": 0.292,
+          "gold": 22
         },
-        "role": {
-          "precision": 0.108,
-          "recall": 0.346,
-          "f1": 0.165,
+        "action": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
           "gold": 26
         }
       },
@@ -97,95 +109,107 @@
   },
   "test": {
     "rules": {
-      "reports": 400,
-      "precision": 1.0,
-      "recall": 0.302,
-      "f1": 0.464,
+      "replies": 400,
+      "precision": 0.157,
+      "recall": 0.094,
+      "f1": 0.118,
       "f1_95ci": [
-        0.403,
-        0.523
+        0.084,
+        0.16
       ],
-      "f1_ignoring_type": 0.464,
-      "false_alarm_rate": 0.0,
+      "f1_ignoring_type": 0.118,
+      "false_alarm_rate": 0.325,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
-        "duration": {
-          "precision": 1.0,
-          "recall": 0.468,
-          "f1": 0.637,
-          "gold": 62
-        },
-        "hours": {
-          "precision": 1.0,
-          "recall": 1.0,
-          "f1": 1.0,
-          "gold": 71
-        },
-        "dates": {
+        "status": {
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
-          "gold": 62
+          "gold": 40
         },
-        "employer": {
+        "date": {
+          "precision": 0.5,
+          "recall": 0.054,
+          "f1": 0.097,
+          "gold": 56
+        },
+        "amount": {
+          "precision": 0.341,
+          "recall": 0.312,
+          "f1": 0.326,
+          "gold": 48
+        },
+        "policy": {
+          "precision": 0.139,
+          "recall": 0.208,
+          "f1": 0.167,
+          "gold": 48
+        },
+        "item": {
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
-          "gold": 66
+          "gold": 55
         },
-        "role": {
+        "action": {
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
-          "gold": 70
+          "gold": 51
         }
       },
       "median_seconds": 0.0
     },
     "tfidf": {
-      "reports": 400,
-      "precision": 0.204,
-      "recall": 0.338,
-      "f1": 0.255,
+      "replies": 400,
+      "precision": 0.155,
+      "recall": 0.322,
+      "f1": 0.21,
       "f1_95ci": [
-        0.216,
-        0.289
+        0.174,
+        0.242
       ],
-      "f1_ignoring_type": 0.316,
-      "false_alarm_rate": 0.791,
+      "f1_ignoring_type": 0.214,
+      "false_alarm_rate": 0.747,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
-        "duration": {
-          "precision": 0.31,
-          "recall": 0.645,
-          "f1": 0.419,
-          "gold": 62
-        },
-        "hours": {
-          "precision": 0.667,
-          "recall": 0.592,
-          "f1": 0.627,
-          "gold": 71
-        },
-        "dates": {
+        "status": {
           "precision": 0.222,
-          "recall": 0.226,
-          "f1": 0.224,
-          "gold": 62
+          "recall": 0.1,
+          "f1": 0.138,
+          "gold": 40
         },
-        "employer": {
+        "date": {
+          "precision": 0.14,
+          "recall": 0.661,
+          "f1": 0.231,
+          "gold": 56
+        },
+        "amount": {
+          "precision": 0.3,
+          "recall": 0.562,
+          "f1": 0.391,
+          "gold": 48
+        },
+        "policy": {
+          "precision": 0.326,
+          "recall": 0.312,
+          "f1": 0.319,
+          "gold": 48
+        },
+        "item": {
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
-          "gold": 66
+          "gold": 55
         },
-        "role": {
-          "precision": 0.062,
-          "recall": 0.229,
-          "f1": 0.098,
-          "gold": 70
+        "action": {
+          "precision": 0.146,
+          "recall": 0.255,
+          "f1": 0.186,
+          "gold": 51
         }
       },
       "median_seconds": 0.0002
@@ -193,94 +217,106 @@
   },
   "challenge": {
     "rules": {
-      "reports": 30,
-      "precision": 0.818,
+      "replies": 50,
+      "precision": 0.875,
       "recall": 0.5,
-      "f1": 0.621,
+      "f1": 0.636,
       "f1_95ci": [
-        0.37,
-        0.815
+        0.457,
+        0.773
       ],
-      "f1_ignoring_type": 0.621,
-      "false_alarm_rate": 0.071,
+      "f1_ignoring_type": 0.682,
+      "false_alarm_rate": 0.042,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
-        "duration": {
-          "precision": 0.667,
+        "status": {
+          "precision": 1.0,
           "recall": 0.333,
-          "f1": 0.444,
+          "f1": 0.5,
           "gold": 6
         },
-        "hours": {
+        "date": {
+          "precision": 1.0,
+          "recall": 0.333,
+          "f1": 0.5,
+          "gold": 6
+        },
+        "amount": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1": 0.8,
+          "gold": 5
+        },
+        "policy": {
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "gold": 4
+        },
+        "item": {
           "precision": 1.0,
           "recall": 1.0,
           "f1": 1.0,
           "gold": 3
         },
-        "dates": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0.0,
-          "gold": 3
-        },
-        "employer": {
+        "action": {
           "precision": 0.667,
-          "recall": 1.0,
-          "f1": 0.8,
-          "gold": 2
-        },
-        "role": {
-          "precision": 1.0,
           "recall": 0.5,
-          "f1": 0.667,
+          "f1": 0.571,
           "gold": 4
         }
       },
       "median_seconds": 0.0
     },
     "tfidf": {
-      "reports": 30,
-      "precision": 0.529,
+      "replies": 50,
+      "precision": 0.359,
       "recall": 0.5,
-      "f1": 0.514,
+      "f1": 0.418,
       "f1_95ci": [
-        0.312,
-        0.7
+        0.261,
+        0.568
       ],
-      "f1_ignoring_type": 0.514,
-      "false_alarm_rate": 0.429,
+      "f1_ignoring_type": 0.507,
+      "false_alarm_rate": 0.625,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
-        "duration": {
-          "precision": 0.667,
+        "status": {
+          "precision": 0.4,
           "recall": 0.333,
-          "f1": 0.444,
+          "f1": 0.364,
           "gold": 6
         },
-        "hours": {
+        "date": {
+          "precision": 0.167,
+          "recall": 0.5,
+          "f1": 0.25,
+          "gold": 6
+        },
+        "amount": {
+          "precision": 0.571,
+          "recall": 0.8,
+          "f1": 0.667,
+          "gold": 5
+        },
+        "policy": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1": 0.667,
+          "gold": 4
+        },
+        "item": {
           "precision": 0.667,
           "recall": 0.667,
           "f1": 0.667,
           "gold": 3
         },
-        "dates": {
-          "precision": 0.4,
-          "recall": 0.667,
-          "f1": 0.5,
-          "gold": 3
-        },
-        "employer": {
-          "precision": 0.5,
-          "recall": 0.5,
-          "f1": 0.5,
-          "gold": 2
-        },
-        "role": {
-          "precision": 0.5,
-          "recall": 0.5,
-          "f1": 0.5,
+        "action": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
           "gold": 4
         }
       },

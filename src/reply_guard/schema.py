@@ -1,4 +1,4 @@
-"""The data that crosses every boundary: facts in, findings out."""
+"""The data that crosses every boundary: an order and a reply in, findings out."""
 
 from __future__ import annotations
 
@@ -6,25 +6,28 @@ import json
 from dataclasses import asdict, dataclass, field
 from datetime import date
 
-TYPES = ("duration", "hours", "dates", "employer", "role")
+TYPES = ("status", "date", "amount", "policy", "item", "action")
+STATUSES = ("processing", "shipped", "delivered", "cancelled")
 
 
 @dataclass(frozen=True)
-class Facts:
-    """What the documents established. Mirrors the reviewer's fact sheet."""
+class Order:
+    """What the shop's database says. Money is in cents: floats do not compare exactly."""
 
-    company: str
-    department: str
-    start: date
-    end: date
-    days: int
-    hours: int
-    score: int
-
-    @property
-    def weeks(self) -> int:
-        """Calendar weeks, counting a Monday-to-Friday week as a whole one."""
-        return round(((self.end - self.start).days + 1) / 7)
+    order_id: str
+    quantity: int
+    item: str
+    total: int
+    shipping: int
+    status: str
+    ordered: date
+    shipped: date | None
+    delivery: date | None  # expected, or actual once the status is "delivered"
+    return_days: int
+    warranty_months: int
+    refund: int = 0
+    voucher_percent: int = 0
+    replacement: bool = False
 
 
 @dataclass(frozen=True)
@@ -36,25 +39,23 @@ class Finding:
 @dataclass(frozen=True)
 class Example:
     id: str
-    facts: Facts
-    report: str
+    order: Order
+    question: str
+    reply: str
     findings: list[Finding] = field(default_factory=list)
 
     def to_json(self) -> str:
-        raw = asdict(self)
-        raw["facts"]["start"] = self.facts.start.isoformat()
-        raw["facts"]["end"] = self.facts.end.isoformat()
-        return json.dumps(raw, ensure_ascii=False)
+        return json.dumps(asdict(self), ensure_ascii=False, default=date.isoformat)
 
     @classmethod
     def from_json(cls, line: str) -> Example:
         raw = json.loads(line)
-        facts = raw["facts"]
-        facts["start"] = date.fromisoformat(facts["start"])
-        facts["end"] = date.fromisoformat(facts["end"])
-        return cls(
-            raw["id"], Facts(**facts), raw["report"], [Finding(**f) for f in raw["findings"]]
-        )
+        order = raw["order"]
+        for name in ("ordered", "shipped", "delivery"):
+            if order[name]:
+                order[name] = date.fromisoformat(order[name])
+        findings = [Finding(**f) for f in raw["findings"]]
+        return cls(raw["id"], Order(**order), raw["question"], raw["reply"], findings)
 
 
 @dataclass(frozen=True)
@@ -66,7 +67,7 @@ class Parsed:
 
 
 def dump_findings(findings: list[Finding]) -> str:
-    return json.dumps({"inconsistencies": [asdict(f) for f in findings]}, ensure_ascii=False)
+    return json.dumps({"contradictions": [asdict(f) for f in findings]}, ensure_ascii=False)
 
 
 def parse_findings(text: str) -> Parsed:
@@ -79,7 +80,7 @@ def parse_findings(text: str) -> Parsed:
     if start == -1 or end < start:
         return Parsed([], False)
     try:
-        items = json.loads(text[start : end + 1])["inconsistencies"]
+        items = json.loads(text[start : end + 1])["contradictions"]
         findings = [Finding(i["type"], i["quote"].strip()) for i in items]
     except (ValueError, KeyError, TypeError, AttributeError):
         return Parsed([], False)

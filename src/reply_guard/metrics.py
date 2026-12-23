@@ -7,7 +7,7 @@ import re
 from collections import Counter
 from dataclasses import dataclass
 
-from audit_lora.schema import TYPES, Example, Finding, Parsed
+from reply_guard.schema import TYPES, Example, Finding, Parsed
 
 
 def _tokens(text: str) -> list[str]:
@@ -17,7 +17,7 @@ def _tokens(text: str) -> list[str]:
 def same_passage(predicted: str, gold: str) -> bool:
     """Whether a quote would lead a reader to the gold sentence.
 
-    A fragment of the sentence counts. Quoting the whole report does not: overlap is
+    A fragment of the sentence counts. Quoting the whole reply does not: overlap is
     measured in both directions.
     """
     p, g = _tokens(predicted), _tokens(gold)
@@ -70,12 +70,12 @@ def _count(rows: list[tuple[Example, Parsed]], *, typed: bool = True) -> Counts:
 
 
 def _interval(rows: list[tuple[Example, Parsed]], samples: int = 1000) -> list[float]:
-    """95 % bootstrap interval for F1, resampling whole reports."""
+    """95 % bootstrap interval for F1, resampling whole replies."""
     rng = random.Random(0)
-    per_report = [_count([row]) for row in rows]
+    per_reply = [_count([row]) for row in rows]
     scores = []
     for _ in range(samples):
-        drawn = rng.choices(per_report, k=len(per_report))
+        drawn = rng.choices(per_reply, k=len(per_reply))
         scores.append(
             Counts(
                 sum(c.hit for c in drawn),
@@ -89,11 +89,11 @@ def _interval(rows: list[tuple[Example, Parsed]], samples: int = 1000) -> list[f
 
 def score(examples: list[Example], answers: list[Parsed]) -> dict:
     if len(examples) != len(answers) or not examples:
-        raise ValueError(f"{len(examples)} reports but {len(answers)} answers")
+        raise ValueError(f"{len(examples)} replies but {len(answers)} answers")
     rows = list(zip(examples, answers, strict=True))
     total = _count(rows)
     clean = [p for e, p in rows if not e.findings]
-    quotes = [(f.quote, e.report) for e, p in rows for f in p.findings]
+    quotes = [(f.quote, e.reply) for e, p in rows for f in p.findings]
 
     per_type = {}
     for t in TYPES:
@@ -111,14 +111,14 @@ def score(examples: list[Example], answers: list[Parsed]) -> dict:
         }
 
     return {
-        "reports": len(rows),
+        "replies": len(rows),
         "precision": round(total.precision, 3),
         "recall": round(total.recall, 3),
         "f1": round(total.f1, 3),
         "f1_95ci": _interval(rows),
         # The right sentence, whatever type it was given.
         "f1_ignoring_type": round(_count(rows, typed=False).f1, 3),
-        # Clean reports with at least one finding: what a coordinator would stop trusting.
+        # Correct replies that were flagged anyway: each one is a customer kept waiting.
         "false_alarm_rate": round(sum(bool(p.findings) for p in clean) / len(clean), 3)
         if clean
         else None,

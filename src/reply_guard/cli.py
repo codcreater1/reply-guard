@@ -8,11 +8,13 @@ import statistics
 import time
 from pathlib import Path
 
-from audit_lora.baselines import BASELINES
-from audit_lora.generate import make_split
-from audit_lora.metrics import score
-from audit_lora.schema import Example, dump_findings, parse_findings
-from audit_lora.store import RESULTS, Answer, load_answers, save_answers
+from reply_guard.annotate import annotate, cohen_kappa, load_annotations, sentence_labels
+from reply_guard.baselines import BASELINES
+from reply_guard.generate import make_split
+from reply_guard.metrics import score
+from reply_guard.schema import Example, dump_findings, parse_findings
+from reply_guard.store import RESULTS, Answer, load_answers, save_answers
+from reply_guard.text import sentences
 
 DATA = Path("data")
 SIZES = {"train": 4000, "valid": 200, "test": 400}
@@ -35,7 +37,7 @@ def cmd_data(args: argparse.Namespace) -> None:
         lines = "".join(e.to_json() + "\n" for e in examples)
         (out / f"{split}.jsonl").write_text(lines, encoding="utf-8")
         clean = sum(not e.findings for e in examples)
-        print(f"{split}: {size} reports, {clean} without contradictions")
+        print(f"{split}: {size} replies, {clean} without contradictions")
 
 
 def cmd_baseline(args: argparse.Namespace) -> None:
@@ -48,6 +50,24 @@ def cmd_baseline(args: argparse.Namespace) -> None:
             text = dump_findings(system.predict(example))
             answers.append(Answer(example.id, text, round(time.perf_counter() - began, 5)))
         print(save_answers(system.name, split, answers))
+
+
+def cmd_annotate(args: argparse.Namespace) -> None:
+    annotate(load_split("challenge"), DATA / "annotations" / f"{args.name}.jsonl")
+
+
+def cmd_agreement(args: argparse.Namespace) -> None:
+    labels = load_annotations(DATA / "annotations" / f"{args.name}.jsonl")
+    examples = [e for e in load_split("challenge") if e.id in labels]
+    ours = [x for e in examples for x in sentence_labels(e)]
+    theirs = [x for e in examples for x in labels[e.id]]
+    print(f"{len(examples)} replies, {len(ours)} sentences")
+    print(f"Cohen's kappa: {cohen_kappa(ours, theirs):.3f}\n\nDisagreements:")
+    for example in examples:
+        parts, mine = sentences(example.reply), sentence_labels(example)
+        for sentence, a, b in zip(parts, mine, labels[example.id], strict=True):
+            if a != b:
+                print(f"- {example.id}: author={a}, {args.name}={b}: {sentence}")
 
 
 def cmd_score(args: argparse.Namespace) -> None:
@@ -76,7 +96,7 @@ def cmd_score(args: argparse.Namespace) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(prog="audit-lora")
+    parser = argparse.ArgumentParser(prog="reply-guard")
     commands = parser.add_subparsers(required=True)
 
     data = commands.add_parser("data", help="write the synthetic splits")
@@ -87,6 +107,14 @@ def main() -> None:
     baseline.add_argument("name", choices=BASELINES)
     baseline.add_argument("--splits", nargs="+", choices=EVAL_SPLITS, default=EVAL_SPLITS)
     baseline.set_defaults(run=cmd_baseline)
+
+    annotating = commands.add_parser("annotate", help="label the challenge set by hand")
+    annotating.add_argument("name", help="your name, used for the file")
+    annotating.set_defaults(run=cmd_annotate)
+
+    agreement = commands.add_parser("agreement", help="compare hand labels with the author's")
+    agreement.add_argument("name")
+    agreement.set_defaults(run=cmd_agreement)
 
     scoring = commands.add_parser("score", help="score all stored answers")
     scoring.add_argument("--splits", nargs="+", choices=EVAL_SPLITS, default=EVAL_SPLITS)

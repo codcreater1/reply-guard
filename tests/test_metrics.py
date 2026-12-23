@@ -1,57 +1,63 @@
-from datetime import date
-
 import pytest
 
-from audit_lora.metrics import same_passage, score
-from audit_lora.schema import Example, Facts, Finding, Parsed
+from reply_guard.metrics import same_passage, score
+from reply_guard.schema import Example, Finding, Parsed
 
-FACTS = Facts("Acme Ltd", "IT", date(2026, 7, 6), date(2026, 8, 14), 30, 240, 88)
-WRONG = "Over the four months I spent here I learned a lot."
-REPORT = f"I like databases and I like tests. {WRONG} My supervisor was patient with me."
-DIRTY = Example("a", FACTS, REPORT, [Finding("duration", WRONG)])
-CLEAN = Example("b", FACTS, "All was well.")
+WRONG = "It was handed to the carrier on 19 March."
+REPLY = f"Thanks for writing to us today. {WRONG} Let me know if you need anything else at all."
+
+
+@pytest.fixture
+def dirty(order):
+    return Example("a", order, "?", REPLY, [Finding("date", WRONG)])
+
+
+@pytest.fixture
+def clean(order):
+    return Example("b", order, "?", "All is well.")
 
 
 def answer(*findings, valid=True):
     return Parsed(list(findings), valid)
 
 
-def test_perfect_answers():
-    s = score([DIRTY, CLEAN], [answer(*DIRTY.findings), answer()])
+def test_perfect_answers(dirty, clean):
+    s = score([dirty, clean], [answer(*dirty.findings), answer()])
     assert (s["precision"], s["recall"], s["f1"], s["false_alarm_rate"]) == (1, 1, 1, 0)
 
 
-def test_saying_nothing_earns_nothing():
-    assert score([DIRTY, CLEAN], [answer(), answer()])["f1"] == 0
+def test_saying_nothing_earns_nothing(dirty, clean):
+    assert score([dirty, clean], [answer(), answer()])["f1"] == 0
 
 
-def test_repeating_a_correct_finding_costs_precision():
-    s = score([DIRTY], [answer(*DIRTY.findings * 2)])
+def test_repeating_a_correct_finding_costs_precision(dirty):
+    s = score([dirty], [answer(*dirty.findings * 2)])
     assert s["precision"] == 0.5 and s["recall"] == 1
 
 
-def test_wrong_type_only_counts_when_types_are_ignored():
-    s = score([DIRTY], [answer(Finding("hours", WRONG))])
+def test_wrong_type_only_counts_when_types_are_ignored(dirty):
+    s = score([dirty], [answer(Finding("status", WRONG))])
     assert s["f1"] == 0 and s["f1_ignoring_type"] == 1
 
 
-def test_a_finding_on_a_clean_report_is_a_false_alarm():
-    assert score([CLEAN], [answer(Finding("role", "All was well."))])["false_alarm_rate"] == 1
+def test_a_finding_on_a_correct_reply_is_a_false_alarm(clean):
+    s = score([clean], [answer(Finding("item", "All is well."))])
+    assert s["false_alarm_rate"] == 1
 
 
-def test_invented_quotes_are_visible():
-    s = score([DIRTY], [answer(Finding("duration", "Over the four months here"))])
+def test_invented_quotes_are_visible(dirty):
+    s = score([dirty], [answer(Finding("date", "Handed over on 19 March"))])
     assert s["quotes_verbatim"] == 0
 
 
 def test_quote_matching():
-    assert same_passage("four months I spent here", WRONG)
+    assert same_passage("handed to the carrier on 19 March", WRONG)
     assert same_passage(WRONG.lower(), WRONG)
-    assert not same_passage("My supervisor was patient with me.", WRONG)
-    assert not same_passage("four", WRONG)
-    assert not same_passage(REPORT, WRONG)
+    assert not same_passage("Thanks for writing to us today.", WRONG)
+    assert not same_passage("carrier", WRONG)
+    assert not same_passage(REPLY, WRONG)
 
 
-def test_missing_answers_are_an_error():
+def test_missing_answers_are_an_error(dirty, clean):
     with pytest.raises(ValueError):
-        score([DIRTY, CLEAN], [answer()])
+        score([dirty, clean], [answer()])
