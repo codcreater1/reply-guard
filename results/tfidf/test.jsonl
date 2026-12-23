@@ -1,0 +1,400 @@
+{"id": "test-00000", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00021}
+{"id": "test-00001", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "test-00002", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00003", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"15 Jul is the day you bought it.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}]}", "seconds": 0.00019}
+{"id": "test-00004", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}]}", "seconds": 0.00018}
+{"id": "test-00005", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00018}
+{"id": "test-00006", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on Saturday, 5 September.\"}]}", "seconds": 0.00017}
+{"id": "test-00007", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The driver dropped it off on 2 October 2026.\"}, {\"type\": \"amount\", \"quote\": \"Your card statement should show 38.80 EUR from us.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00008", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Getting it to you cost 11.90 EUR.\"}, {\"type\": \"date\", \"quote\": \"The first scan by the courier is from 10 March.\"}]}", "seconds": 0.00018}
+{"id": "test-00009", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 2026-06-02.\"}]}", "seconds": 0.00017}
+{"id": "test-00010", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00011", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 18 Jun.\"}]}", "seconds": 0.00018}
+{"id": "test-00012", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00013", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 7.00 EUR.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}, {\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on Tuesday, 5 May.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00014", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00015", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to €5.95.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00016", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on Sunday, 11 January.\"}, {\"type\": \"amount\", \"quote\": \"The matching bluetooth speaker sells for 99.50 EUR.\"}]}", "seconds": 0.00018}
+{"id": "test-00017", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00018", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The first scan by the courier is from 2026-07-13.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 5.95 euros.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00019", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"policy\", \"quote\": \"You are protected against defects for 60 months.\"}, {\"type\": \"amount\", \"quote\": \"We sent 238.40 EUR back to your card.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on Friday, 30 October.\"}]}", "seconds": 0.00017}
+{"id": "test-00020", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00016}
+{"id": "test-00021", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 10 May.\"}]}", "seconds": 0.00018}
+{"id": "test-00022", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on June 22.\"}]}", "seconds": 0.00017}
+{"id": "test-00023", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The box went out the door on 3 September.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 19 October 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00024", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00025", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 7 October.\"}]}", "seconds": 0.00017}
+{"id": "test-00026", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "test-00027", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Getting it to you cost 7.00 euros.\"}]}", "seconds": 0.00017}
+{"id": "test-00028", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00029", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on 12 Jan.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00019}
+{"id": "test-00030", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Getting it to you cost 4.95 euros.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 2 Feb.\"}]}", "seconds": 0.00017}
+{"id": "test-00031", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "test-00032", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00033", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00034", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00035", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"amount\", \"quote\": \"Getting it to you cost 5.95 euros.\"}]}", "seconds": 0.00017}
+{"id": "test-00036", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 5 October.\"}]}", "seconds": 0.00016}
+{"id": "test-00037", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 3.90 EUR.\"}]}", "seconds": 0.00017}
+{"id": "test-00038", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00039", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}, {\"type\": \"amount\", \"quote\": \"44.00 EUR was credited back to you.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00040", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your card statement should show 156.95 euros from us.\"}]}", "seconds": 0.00017}
+{"id": "test-00041", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 13 December 2026.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on 20 November 2026.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00042", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00043", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 45 days for returns, which does not apply to this order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00044", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00016}
+{"id": "test-00045", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00046", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"policy\", \"quote\": \"We take it back for one week, no questions asked.\"}, {\"type\": \"date\", \"quote\": \"The box went out the door on 3 August 2026.\"}, {\"type\": \"amount\", \"quote\": \"The receipt adds up to €40.89.\"}]}", "seconds": 0.00022}
+{"id": "test-00047", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00048", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00049", "text": "{\"contradictions\": []}", "seconds": 0.00019}
+{"id": "test-00050", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on Wednesday, 22 April.\"}]}", "seconds": 0.00017}
+{"id": "test-00051", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 2026-07-14.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 28 May.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00052", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on January 15.\"}, {\"type\": \"date\", \"quote\": \"Look out for the doorbell on 21 Nov.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00053", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"You are protected against defects for 18 months.\"}]}", "seconds": 0.00017}
+{"id": "test-00054", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 2026-02-05.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00055", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Look out for the doorbell on April 24.\"}]}", "seconds": 0.00019}
+{"id": "test-00056", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00057", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on Monday, 19 October.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00058", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}]}", "seconds": 0.00017}
+{"id": "test-00059", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00060", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00061", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 4.90 EUR.\"}, {\"type\": \"date\", \"quote\": \"The box went out the door on 24 Jun.\"}]}", "seconds": 0.00018}
+{"id": "test-00062", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 12 October.\"}, {\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}]}", "seconds": 0.00017}
+{"id": "test-00063", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"The receipt adds up to 195.89 EUR.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on 26 Oct.\"}, {\"type\": \"policy\", \"quote\": \"If you are not happy with it, you get 1 week to bring it back.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on Saturday, 12 December.\"}]}", "seconds": 0.00019}
+{"id": "test-00064", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to €7.00.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00065", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on Sunday, 26 July.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 45 days for returns, which does not apply to this order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00019}
+{"id": "test-00066", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Look out for the doorbell on Monday, 9 February.\"}]}", "seconds": 0.00018}
+{"id": "test-00067", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00068", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to €7.\"}]}", "seconds": 0.00017}
+{"id": "test-00069", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00070", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Your card statement should show 95.89 EUR from us.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00018}
+{"id": "test-00071", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on Monday, 11 May.\"}]}", "seconds": 0.00017}
+{"id": "test-00072", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 2026-10-25.\"}, {\"type\": \"amount\", \"quote\": \"We sent 31.90 EUR back to your card.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00019}
+{"id": "test-00073", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"8 June is the day you bought it.\"}]}", "seconds": 0.00017}
+{"id": "test-00074", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00075", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00076", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on Wednesday, 21 October.\"}]}", "seconds": 0.00018}
+{"id": "test-00077", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on Saturday, 30 May.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 11 June.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00078", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00079", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00080", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}]}", "seconds": 0.00016}
+{"id": "test-00081", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00082", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}]}", "seconds": 0.00018}
+{"id": "test-00083", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"amount\", \"quote\": \"Getting it to you cost €14.95.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00084", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 2026-11-25.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00085", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The matching electric kettle sells for 10.90 EUR.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on February 6.\"}]}", "seconds": 0.00019}
+{"id": "test-00086", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 3.90 euros.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on September 16.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00022}
+{"id": "test-00087", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"item\", \"quote\": \"April 22 is the day you bought it.\"}]}", "seconds": 0.00022}
+{"id": "test-00088", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 45 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00019}
+{"id": "test-00089", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on June 12.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00090", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 4.90 euros.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00091", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00016}
+{"id": "test-00092", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00093", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00094", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00018}
+{"id": "test-00095", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 10 September.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 2026-08-27.\"}]}", "seconds": 0.00017}
+{"id": "test-00096", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00097", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00098", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00099", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 3 March.\"}, {\"type\": \"policy\", \"quote\": \"Should it break, we repair or replace it for 18 months.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00100", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00101", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on 9 July.\"}]}", "seconds": 0.00017}
+{"id": "test-00102", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"We sent 15.50 euros back to your card.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00103", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 5.95 euros.\"}]}", "seconds": 0.00017}
+{"id": "test-00104", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00105", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our courier marked it as handed over on Saturday, 5 September.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 5 EUR.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00106", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"item\", \"quote\": \"3 Nov is the day you bought it.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00017}
+{"id": "test-00107", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}]}", "seconds": 0.00017}
+{"id": "test-00108", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 3 December 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00109", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 7 Aug.\"}]}", "seconds": 0.00018}
+{"id": "test-00110", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The receipt adds up to 59.40 euros.\"}, {\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 22 Jun.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00019}
+{"id": "test-00111", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00112", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00113", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00114", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "test-00115", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The receipt adds up to 236.80 euros.\"}]}", "seconds": 0.00017}
+{"id": "test-00116", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00117", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00118", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00016}
+{"id": "test-00119", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 5.95 EUR.\"}, {\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}]}", "seconds": 0.00017}
+{"id": "test-00120", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"If you are not happy with it, you get 2 weeks to bring it back.\"}]}", "seconds": 0.00016}
+{"id": "test-00121", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on March 4.\"}]}", "seconds": 0.00017}
+{"id": "test-00122", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00016}
+{"id": "test-00123", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00124", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on Tuesday, 27 October.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00125", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00126", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00127", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00128", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 6.90 EUR.\"}, {\"type\": \"date\", \"quote\": \"The first scan by the courier is from June 16.\"}]}", "seconds": 0.00017}
+{"id": "test-00129", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 26 May.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00130", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 31 October.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 22 September.\"}]}", "seconds": 0.00017}
+{"id": "test-00131", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "test-00132", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"date\", \"quote\": \"The box went out the door on September 22.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 26 Oct.\"}]}", "seconds": 0.00017}
+{"id": "test-00133", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The matching bookshelf sells for 7.99 EUR.\"}]}", "seconds": 0.00018}
+{"id": "test-00134", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"222.00 euros was credited back to you.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on February 7.\"}, {\"type\": \"policy\", \"quote\": \"If you are not happy with it, you get 90 days to bring it back.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00135", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00136", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00137", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to €2.90.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00017}
+{"id": "test-00138", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00139", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00140", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on 18 January.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 4.90 euros.\"}]}", "seconds": 0.00016}
+{"id": "test-00141", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The box went out the door on Friday, 21 August.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00142", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00143", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 31 Aug.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on 6 July.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 9.90 EUR.\"}]}", "seconds": 0.00019}
+{"id": "test-00144", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The box went out the door on Sunday, 2 August.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00145", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00146", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "test-00147", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "test-00148", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on Wednesday, 5 August.\"}]}", "seconds": 0.00016}
+{"id": "test-00149", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00150", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00151", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00152", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 3.90 euros.\"}]}", "seconds": 0.00017}
+{"id": "test-00153", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00154", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"We sent 50 euros back to your card.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 45 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00017}
+{"id": "test-00155", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to €5.95.\"}]}", "seconds": 0.00018}
+{"id": "test-00156", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 12.95 euros.\"}]}", "seconds": 0.00017}
+{"id": "test-00157", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00016}
+{"id": "test-00158", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"The box went out the door on July 27.\"}]}", "seconds": 0.00018}
+{"id": "test-00159", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on Thursday, 2 April.\"}]}", "seconds": 0.00016}
+{"id": "test-00160", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 20 October 2026.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00161", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}, {\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 6 May 2026.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00162", "text": "{\"contradictions\": []}", "seconds": 0.0002}
+{"id": "test-00163", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00016}
+{"id": "test-00164", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00165", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to €4.90.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 26 June 2026.\"}]}", "seconds": 0.00018}
+{"id": "test-00166", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"We sent 64.85 EUR back to your card.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 1 July.\"}]}", "seconds": 0.00018}
+{"id": "test-00167", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 28 September.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00168", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 7.00 euros.\"}]}", "seconds": 0.00017}
+{"id": "test-00169", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00170", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00171", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00172", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 2026-11-15.\"}]}", "seconds": 0.00017}
+{"id": "test-00173", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00174", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "test-00175", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"59.90 EUR was credited back to you.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00176", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on July 19.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on August 31.\"}]}", "seconds": 0.00018}
+{"id": "test-00177", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 31 August 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00178", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00179", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to €5.95.\"}]}", "seconds": 0.00017}
+{"id": "test-00180", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00181", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on 2026-08-31.\"}]}", "seconds": 0.00017}
+{"id": "test-00182", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00183", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.0002}
+{"id": "test-00184", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00185", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00186", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 4.95 EUR.\"}, {\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00187", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The first scan by the courier is from 18 March.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00188", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00189", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00190", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"The box went out the door on Thursday, 2 July.\"}, {\"type\": \"amount\", \"quote\": \"114.45 EUR was credited back to you.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00191", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00192", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 3.90 euros.\"}]}", "seconds": 0.00016}
+{"id": "test-00193", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The box went out the door on January 31.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00194", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00195", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00196", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 1 March.\"}]}", "seconds": 0.00018}
+{"id": "test-00197", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00198", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00199", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00200", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00018}
+{"id": "test-00201", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00202", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00203", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on Thursday, 28 May.\"}]}", "seconds": 0.00016}
+{"id": "test-00204", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}]}", "seconds": 0.00017}
+{"id": "test-00205", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Look out for the doorbell on 18 March.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 4.90 euros.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on March 17.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00019}
+{"id": "test-00206", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The receipt adds up to 99.94 EUR.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00207", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 4.90 EUR.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00015}
+{"id": "test-00208", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00209", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to €4.90.\"}]}", "seconds": 0.00017}
+{"id": "test-00210", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on 22 Sep.\"}, {\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00211", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"amount\", \"quote\": \"The matching running belt sells for €11.90.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00212", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00213", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on 16 August.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00214", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}, {\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}]}", "seconds": 0.00017}
+{"id": "test-00215", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00216", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00217", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00016}
+{"id": "test-00218", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Look out for the doorbell on 6 Apr.\"}]}", "seconds": 0.00016}
+{"id": "test-00219", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"policy\", \"quote\": \"Once it arrives, the clock for returns runs for 21 days.\"}]}", "seconds": 0.00018}
+{"id": "test-00220", "text": "{\"contradictions\": []}", "seconds": 0.00019}
+{"id": "test-00221", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Everything together set you back 95.90 EUR.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 18 November 2026.\"}]}", "seconds": 0.00018}
+{"id": "test-00222", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "test-00223", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 5.95 euros.\"}]}", "seconds": 0.00018}
+{"id": "test-00224", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "test-00225", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00226", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}]}", "seconds": 0.00018}
+{"id": "test-00227", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"February 5 is the day you bought it.\"}]}", "seconds": 0.00018}
+{"id": "test-00228", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 7 July.\"}]}", "seconds": 0.00016}
+{"id": "test-00229", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The driver dropped it off on March 23.\"}]}", "seconds": 0.00018}
+{"id": "test-00230", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Look out for the doorbell on 26 Aug.\"}]}", "seconds": 0.00017}
+{"id": "test-00231", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00232", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"policy\", \"quote\": \"If you are not happy with it, you get three weeks to bring it back.\"}]}", "seconds": 0.00018}
+{"id": "test-00233", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00234", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00235", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to €5.90.\"}]}", "seconds": 0.00018}
+{"id": "test-00236", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00237", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The receipt adds up to 51.80 euros.\"}]}", "seconds": 0.00016}
+{"id": "test-00238", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00239", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00240", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00241", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to €7.00.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on Friday, 13 November.\"}]}", "seconds": 0.00018}
+{"id": "test-00242", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00243", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"If you are not happy with it, you get 45 days to bring it back.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00244", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 5 EUR.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00245", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00246", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00247", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on Monday, 24 August.\"}, {\"type\": \"amount\", \"quote\": \"Getting it to you cost 7.00 EUR.\"}]}", "seconds": 0.00018}
+{"id": "test-00248", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"The receipt adds up to €95.80.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 25 May.\"}]}", "seconds": 0.00018}
+{"id": "test-00249", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on September 14.\"}, {\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00250", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00251", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00252", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00253", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"We sent €163.89 back to your card.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on May 9.\"}]}", "seconds": 0.00019}
+{"id": "test-00254", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00255", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 2026-09-06.\"}, {\"type\": \"amount\", \"quote\": \"Your card statement should show 37.40 euros from us.\"}]}", "seconds": 0.00018}
+{"id": "test-00256", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00257", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 4.90 euros.\"}]}", "seconds": 0.00017}
+{"id": "test-00258", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The receipt adds up to 25.89 EUR.\"}]}", "seconds": 0.00015}
+{"id": "test-00259", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}]}", "seconds": 0.00017}
+{"id": "test-00260", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}, {\"type\": \"amount\", \"quote\": \"Everything together set you back 90.80 euros.\"}, {\"type\": \"date\", \"quote\": \"The driver dropped it off on 23 April 2026.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00261", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00262", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 4.90 EUR.\"}]}", "seconds": 0.00017}
+{"id": "test-00263", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00264", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00017}
+{"id": "test-00265", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 7 euros.\"}]}", "seconds": 0.00017}
+{"id": "test-00266", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Look out for the doorbell on 2026-10-13.\"}]}", "seconds": 0.00017}
+{"id": "test-00267", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on 4 July 2026.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00268", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"13 December is the day you bought it.\"}]}", "seconds": 0.00015}
+{"id": "test-00269", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on February 5.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on February 24.\"}]}", "seconds": 0.00017}
+{"id": "test-00270", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00271", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 3.90 EUR.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00272", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00273", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 23 September.\"}]}", "seconds": 0.00017}
+{"id": "test-00274", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our courier marked it as handed over on 28 April 2026.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00019}
+{"id": "test-00275", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 2026-06-23.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00276", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 45 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00017}
+{"id": "test-00277", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The box went out the door on 2026-08-10.\"}, {\"type\": \"amount\", \"quote\": \"We sent €33.50 back to your card.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}, {\"type\": \"policy\", \"quote\": \"If you are not happy with it, you get 45 days to bring it back.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.0002}
+{"id": "test-00278", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"We sent 64.00 euros back to your card.\"}]}", "seconds": 0.00018}
+{"id": "test-00279", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"amount\", \"quote\": \"47.99 euros was credited back to you.\"}]}", "seconds": 0.00017}
+{"id": "test-00280", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}]}", "seconds": 0.00018}
+{"id": "test-00281", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00017}
+{"id": "test-00282", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00283", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on 23 Aug.\"}]}", "seconds": 0.00016}
+{"id": "test-00284", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 11 July.\"}]}", "seconds": 0.00017}
+{"id": "test-00285", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00286", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on 2026-04-13.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00287", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 31 March.\"}, {\"type\": \"amount\", \"quote\": \"We sent 109.99 EUR back to your card.\"}]}", "seconds": 0.00018}
+{"id": "test-00288", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00017}
+{"id": "test-00289", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on 5 July.\"}]}", "seconds": 0.00017}
+{"id": "test-00290", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Getting it to you cost €11.95.\"}, {\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 2 Aug.\"}]}", "seconds": 0.00018}
+{"id": "test-00291", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00017}
+{"id": "test-00292", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 1 August 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00293", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our courier marked it as handed over on 7 June 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00294", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00295", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00296", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00297", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "test-00298", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The driver dropped it off on 2026-06-30.\"}]}", "seconds": 0.00017}
+{"id": "test-00299", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to €2.95.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on March 15.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00018}
+{"id": "test-00300", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 7.00 euros.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 45 days for returns, which does not apply to this order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00301", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Your card statement should show 97.40 euros from us.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00302", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"amount\", \"quote\": \"We sent 197.99 euros back to your card.\"}]}", "seconds": 0.00017}
+{"id": "test-00303", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00304", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00305", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00306", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "test-00307", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to €3.90.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 45 days for returns, which does not apply to this order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00308", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 27 January 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00309", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00016}
+{"id": "test-00310", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00311", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 5.95 EUR.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00312", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"If you are not happy with it, you get 3 weeks to bring it back.\"}, {\"type\": \"date\", \"quote\": \"Look out for the doorbell on October 24.\"}]}", "seconds": 0.00016}
+{"id": "test-00313", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00016}
+{"id": "test-00314", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00315", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00316", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00317", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00318", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on 22 May.\"}]}", "seconds": 0.00017}
+{"id": "test-00319", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00320", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 2026-06-07.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}]}", "seconds": 0.00018}
+{"id": "test-00321", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00322", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 45 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00018}
+{"id": "test-00323", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00324", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00325", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 13 Dec.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00326", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00327", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 5 Aug.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00328", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00329", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00330", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Should it break, we repair or replace it for 60 months.\"}, {\"type\": \"amount\", \"quote\": \"206.90 euros was credited back to you.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00331", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 28 October 2026.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}, {\"type\": \"policy\", \"quote\": \"The guarantee on it runs for 18 months.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00019}
+{"id": "test-00332", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Getting it to you cost 7.00 euros.\"}]}", "seconds": 0.00018}
+{"id": "test-00333", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "test-00334", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to €7.90.\"}]}", "seconds": 0.00017}
+{"id": "test-00335", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00016}
+{"id": "test-00336", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00337", "text": "{\"contradictions\": []}", "seconds": 0.00019}
+{"id": "test-00338", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"You are protected against defects for three months.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00339", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00340", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 6 March.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00341", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on December 2.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00018}
+{"id": "test-00342", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00343", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on Sunday, 26 April.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00344", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 26 May 2026.\"}]}", "seconds": 0.00019}
+{"id": "test-00345", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00346", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00347", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00348", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00018}
+{"id": "test-00349", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00350", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00351", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 5.95 EUR.\"}]}", "seconds": 0.00018}
+{"id": "test-00352", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 18 September.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"amount\", \"quote\": \"Postage came to 7 EUR.\"}]}", "seconds": 0.00019}
+{"id": "test-00353", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00354", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00355", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "test-00356", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 18 October.\"}]}", "seconds": 0.00017}
+{"id": "test-00357", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 14 Oct.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00358", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to 8 euros.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00359", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00360", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00361", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 2026-11-18.\"}]}", "seconds": 0.00017}
+{"id": "test-00362", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"73.80 EUR was credited back to you.\"}, {\"type\": \"date\", \"quote\": \"Look out for the doorbell on 30 March 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00363", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00364", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00365", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00366", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00367", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}]}", "seconds": 0.00018}
+{"id": "test-00368", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The driver dropped it off on May 31.\"}]}", "seconds": 0.00017}
+{"id": "test-00369", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on 2026-04-27.\"}, {\"type\": \"action\", \"quote\": \"A second unit was sent to you for free.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00019}
+{"id": "test-00370", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00371", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Postage came to €16.00.\"}]}", "seconds": 0.00017}
+{"id": "test-00372", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00373", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}]}", "seconds": 0.00017}
+{"id": "test-00374", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our courier marked it as handed over on 11 Oct.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00375", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"The box went out the door on 13 Apr.\"}, {\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"date\", \"quote\": \"We are moving to a new warehouse on 18 April 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00376", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The driver dropped it off on 15 Sep.\"}]}", "seconds": 0.00017}
+{"id": "test-00377", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.0002}
+{"id": "test-00378", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our system logged your purchase on Wednesday, 18 March.\"}]}", "seconds": 0.00018}
+{"id": "test-00379", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00380", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00381", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00382", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}, {\"type\": \"amount\", \"quote\": \"Your card statement should show 94.85 EUR from us.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00018}
+{"id": "test-00383", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00384", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on 2026-06-16.\"}, {\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}, {\"type\": \"amount\", \"quote\": \"Getting it to you cost 12.95 EUR.\"}]}", "seconds": 0.00017}
+{"id": "test-00385", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}]}", "seconds": 0.00017}
+{"id": "test-00386", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Had it been lost, we would have sent another one.\"}]}", "seconds": 0.00018}
+{"id": "test-00387", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}, {\"type\": \"date\", \"quote\": \"It all started with your checkout on 14 January 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00388", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Should it break, we repair or replace it for 60 months.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00389", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00390", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00391", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00392", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00393", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"I pulled up your order.\"}, {\"type\": \"date\", \"quote\": \"Look out for the doorbell on 31 August 2026.\"}]}", "seconds": 0.00017}
+{"id": "test-00394", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "test-00395", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "test-00396", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00016}
+{"id": "test-00397", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00398", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"All the best from the support team.\"}]}", "seconds": 0.00017}
+{"id": "test-00399", "text": "{\"contradictions\": []}", "seconds": 0.00017}

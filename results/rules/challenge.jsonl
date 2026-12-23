@@ -1,0 +1,50 @@
+{"id": "challenge-01", "text": "{\"contradictions\": []}", "seconds": 4e-05}
+{"id": "challenge-02", "text": "{\"contradictions\": []}", "seconds": 3e-05}
+{"id": "challenge-03", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-04", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-05", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-06", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"You're in luck, we accept returns for 90 days.\"}]}", "seconds": 2e-05}
+{"id": "challenge-07", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-08", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You were charged €438.00 for this order.\"}]}", "seconds": 1e-05}
+{"id": "challenge-09", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-10", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-11", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-12", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Done, your order is cancelled.\"}, {\"type\": \"amount\", \"quote\": \"I also refunded the €249.00 to your card.\"}]}", "seconds": 2e-05}
+{"id": "challenge-13", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-14", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"I'm sorry, but we have not made any refund on this order.\"}]}", "seconds": 1e-05}
+{"id": "challenge-15", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"We refunded €33.80.\"}]}", "seconds": 1e-05}
+{"id": "challenge-16", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-17", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-18", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-19", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-20", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-21", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-22", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"Your order was for six dinner plates, so I hope the others are fine.\"}]}", "seconds": 2e-05}
+{"id": "challenge-23", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-24", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The plates reached you on 10 October, so you are well within the return window.\"}]}", "seconds": 1e-05}
+{"id": "challenge-25", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-26", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-27", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-28", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-29", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-30", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"We refunded the full €118.00 for both pairs.\"}]}", "seconds": 1e-05}
+{"id": "challenge-31", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-32", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"You ordered a pair of speakers and a cable.\"}]}", "seconds": 1e-05}
+{"id": "challenge-33", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Your machine left us on 14 March.\"}]}", "seconds": 1e-05}
+{"id": "challenge-34", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-35", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You paid €189.00, of which €12.50 was for shipping.\"}]}", "seconds": 1e-05}
+{"id": "challenge-36", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-37", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-38", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-39", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"I can see that the glasses are still in transit.\"}]}", "seconds": 1e-05}
+{"id": "challenge-40", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-41", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"The voucher you got afterwards is not deducted from that.\"}]}", "seconds": 1e-05}
+{"id": "challenge-42", "text": "{\"contradictions\": []}", "seconds": 2e-05}
+{"id": "challenge-43", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-44", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-45", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-46", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"I have given you a 15% voucher because of the wait.\"}]}", "seconds": 2e-05}
+{"id": "challenge-47", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-48", "text": "{\"contradictions\": []}", "seconds": 1e-05}
+{"id": "challenge-49", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"You ordered two office chairs.\"}]}", "seconds": 2e-05}
+{"id": "challenge-50", "text": "{\"contradictions\": []}", "seconds": 2e-05}

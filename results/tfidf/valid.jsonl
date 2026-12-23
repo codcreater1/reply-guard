@@ -1,0 +1,200 @@
+{"id": "valid-00000", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The delivery charge was €16.\"}]}", "seconds": 0.00043}
+{"id": "valid-00001", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 31 March.\"}, {\"type\": \"item\", \"quote\": \"What you bought is two hair dryers.\"}]}", "seconds": 0.00025}
+{"id": "valid-00002", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid €41.90.\"}]}", "seconds": 0.0002}
+{"id": "valid-00003", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00004", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for one year.\"}, {\"type\": \"date\", \"quote\": \"The carrier estimates delivery on Monday, 1 June.\"}]}", "seconds": 0.00018}
+{"id": "valid-00005", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "valid-00006", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 10.99 euros.\"}]}", "seconds": 0.00019}
+{"id": "valid-00007", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on Sunday, 12 April.\"}]}", "seconds": 0.00017}
+{"id": "valid-00008", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on 12 Aug.\"}]}", "seconds": 0.00017}
+{"id": "valid-00009", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "valid-00010", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "valid-00011", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is three chess sets.\"}]}", "seconds": 0.00018}
+{"id": "valid-00012", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on April 16.\"}]}", "seconds": 0.00017}
+{"id": "valid-00013", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 134.99 EUR.\"}, {\"type\": \"date\", \"quote\": \"It arrived at your address on 12 Mar.\"}]}", "seconds": 0.00017}
+{"id": "valid-00014", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on Tuesday, 24 November.\"}]}", "seconds": 0.00017}
+{"id": "valid-00015", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on 2026-11-21.\"}, {\"type\": \"item\", \"quote\": \"What you bought is two chess sets.\"}]}", "seconds": 0.00017}
+{"id": "valid-00016", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It arrived at your address on 2026-07-20.\"}]}", "seconds": 0.00017}
+{"id": "valid-00017", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on 2026-10-05.\"}]}", "seconds": 0.00016}
+{"id": "valid-00018", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "valid-00019", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 60 months.\"}, {\"type\": \"date\", \"quote\": \"The carrier collected it on 4 June.\"}]}", "seconds": 0.00017}
+{"id": "valid-00020", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}]}", "seconds": 0.00016}
+{"id": "valid-00021", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We dispatched it on 21 May.\"}]}", "seconds": 0.00017}
+{"id": "valid-00022", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on 8 Dec.\"}]}", "seconds": 0.00016}
+{"id": "valid-00023", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your payment was 339.50 EUR.\"}]}", "seconds": 0.00016}
+{"id": "valid-00024", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 421.89 EUR.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 3 travel pillows.\"}]}", "seconds": 0.0002}
+{"id": "valid-00025", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on Thursday, 2 April.\"}]}", "seconds": 0.00018}
+{"id": "valid-00026", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}, {\"type\": \"date\", \"quote\": \"It is scheduled to reach you on July 3.\"}]}", "seconds": 0.00017}
+{"id": "valid-00027", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your payment was 41.40 EUR.\"}]}", "seconds": 0.00017}
+{"id": "valid-00028", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 22 April.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}, {\"type\": \"amount\", \"quote\": \"You wrote that you paid 8.99 euros.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 18 months.\"}]}", "seconds": 0.00019}
+{"id": "valid-00029", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 24 months.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is 240.40 euros.\"}, {\"type\": \"amount\", \"quote\": \"Your purchase dates back to April 11.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00019}
+{"id": "valid-00030", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 24 Feb.\"}]}", "seconds": 0.00016}
+{"id": "valid-00031", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is two hair dryers.\"}, {\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}]}", "seconds": 0.00018}
+{"id": "valid-00032", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is one hair dryer.\"}]}", "seconds": 0.00017}
+{"id": "valid-00033", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is a travel pillow.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 24 months.\"}, {\"type\": \"date\", \"quote\": \"It arrived at your address on 18 January.\"}]}", "seconds": 0.00019}
+{"id": "valid-00034", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The delivery charge was €10.00.\"}]}", "seconds": 0.00018}
+{"id": "valid-00035", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for five years.\"}]}", "seconds": 0.00016}
+{"id": "valid-00036", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is €136.99.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 2 garden chairs.\"}, {\"type\": \"date\", \"quote\": \"We dispatched it on 2026-11-06.\"}]}", "seconds": 0.00018}
+{"id": "valid-00037", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on 19 October 2026.\"}]}", "seconds": 0.00016}
+{"id": "valid-00038", "text": "{\"contradictions\": []}", "seconds": 0.00028}
+{"id": "valid-00039", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Your right to return ends after 2 weeks.\"}, {\"type\": \"date\", \"quote\": \"The order was made on 2026-09-11.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is 75.50 EUR.\"}]}", "seconds": 0.00022}
+{"id": "valid-00040", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}]}", "seconds": 0.0002}
+{"id": "valid-00041", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 3 garden chairs.\"}]}", "seconds": 0.00019}
+{"id": "valid-00042", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "valid-00043", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Your purchase dates back to 2026-10-04.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is 32 EUR.\"}]}", "seconds": 0.0002}
+{"id": "valid-00044", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on 2026-02-27.\"}, {\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 0.00017}
+{"id": "valid-00045", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 0.00016}
+{"id": "valid-00046", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}, {\"type\": \"date\", \"quote\": \"The order was made on 26 Feb.\"}]}", "seconds": 0.00018}
+{"id": "valid-00047", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for three years.\"}]}", "seconds": 0.00017}
+{"id": "valid-00048", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00049", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on Sunday, 6 September.\"}]}", "seconds": 0.00017}
+{"id": "valid-00050", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 170.80 euros.\"}]}", "seconds": 0.00018}
+{"id": "valid-00051", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}, {\"type\": \"date\", \"quote\": \"It is scheduled to reach you on Monday, 26 January.\"}, {\"type\": \"amount\", \"quote\": \"Your payment was 143.40 EUR.\"}, {\"type\": \"amount\", \"quote\": \"You wrote that you paid 21.00 EUR.\"}]}", "seconds": 0.00019}
+{"id": "valid-00052", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "valid-00053", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is one garden chair.\"}]}", "seconds": 0.00017}
+{"id": "valid-00054", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It arrived at your address on 18 January 2026.\"}]}", "seconds": 0.00017}
+{"id": "valid-00055", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on 11 September 2026.\"}]}", "seconds": 0.00018}
+{"id": "valid-00056", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00057", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on 24 Feb.\"}]}", "seconds": 0.00018}
+{"id": "valid-00058", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is two travel pillows.\"}]}", "seconds": 0.00018}
+{"id": "valid-00059", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on 18 Jun.\"}]}", "seconds": 0.00017}
+{"id": "valid-00060", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 74.99 euros.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00016}
+{"id": "valid-00061", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 91.90 euros.\"}, {\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for three months.\"}]}", "seconds": 0.00018}
+{"id": "valid-00062", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your payment was 173.50 euros.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}, {\"type\": \"date\", \"quote\": \"The carrier collected it on 2 October.\"}]}", "seconds": 0.00018}
+{"id": "valid-00063", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 0.00017}
+{"id": "valid-00064", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00065", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 4 chess sets.\"}, {\"type\": \"date\", \"quote\": \"It is scheduled to reach you on 11 August.\"}]}", "seconds": 0.00019}
+{"id": "valid-00066", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for five years.\"}, {\"type\": \"date\", \"quote\": \"The carrier estimates delivery on 7 November 2026.\"}, {\"type\": \"amount\", \"quote\": \"Your payment was 36.89 euros.\"}]}", "seconds": 0.00018}
+{"id": "valid-00067", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for one year.\"}, {\"type\": \"amount\", \"quote\": \"You wrote that you paid 66.99 EUR.\"}]}", "seconds": 0.00017}
+{"id": "valid-00068", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is three travel pillows.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 3 years.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00019}
+{"id": "valid-00069", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "valid-00070", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on January 17.\"}]}", "seconds": 0.00018}
+{"id": "valid-00071", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your purchase dates back to 11 Sep.\"}]}", "seconds": 0.00017}
+{"id": "valid-00072", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00073", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on 13 July.\"}]}", "seconds": 0.00017}
+{"id": "valid-00074", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 3 Oct.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 1 garden chair.\"}, {\"type\": \"amount\", \"quote\": \"You wrote that you paid 121.99 EUR.\"}]}", "seconds": 0.00017}
+{"id": "valid-00075", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 1 travel pillow.\"}]}", "seconds": 0.00016}
+{"id": "valid-00076", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for one year.\"}, {\"type\": \"date\", \"quote\": \"The delivery was completed on 30 March 2026.\"}]}", "seconds": 0.00016}
+{"id": "valid-00077", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00078", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on 15 September 2026.\"}]}", "seconds": 0.00017}
+{"id": "valid-00079", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "valid-00080", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 204.40 EUR.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00017}
+{"id": "valid-00081", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid €59.50.\"}, {\"type\": \"item\", \"quote\": \"What you bought is a travel pillow.\"}]}", "seconds": 0.00017}
+{"id": "valid-00082", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We dispatched it on 25 March 2026.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00016}
+{"id": "valid-00083", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 4 travel pillows.\"}]}", "seconds": 0.00017}
+{"id": "valid-00084", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on 4 October.\"}]}", "seconds": 0.00017}
+{"id": "valid-00085", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 0.00017}
+{"id": "valid-00086", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00087", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 6 months.\"}]}", "seconds": 0.00018}
+{"id": "valid-00088", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Your right to return ends after 3 weeks.\"}, {\"type\": \"date\", \"quote\": \"The order was made on 24 Oct.\"}]}", "seconds": 0.00017}
+{"id": "valid-00089", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00090", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on 6 October.\"}]}", "seconds": 0.00016}
+{"id": "valid-00091", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 146.99 euros.\"}]}", "seconds": 0.00016}
+{"id": "valid-00092", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00093", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We dispatched it on 17 July.\"}]}", "seconds": 0.00018}
+{"id": "valid-00094", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00095", "text": "{\"contradictions\": []}", "seconds": 0.00027}
+{"id": "valid-00096", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00022}
+{"id": "valid-00097", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is 610.99 euros.\"}]}", "seconds": 0.00018}
+{"id": "valid-00098", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for two years.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}, {\"type\": \"date\", \"quote\": \"The order was made on 27 June 2026.\"}]}", "seconds": 0.00018}
+{"id": "valid-00099", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on January 18.\"}]}", "seconds": 0.00018}
+{"id": "valid-00100", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on 10 May.\"}]}", "seconds": 0.00018}
+{"id": "valid-00101", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 24 months.\"}]}", "seconds": 0.00018}
+{"id": "valid-00102", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is four travel pillows.\"}, {\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}]}", "seconds": 0.00017}
+{"id": "valid-00103", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 0.00017}
+{"id": "valid-00104", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "valid-00105", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00106", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}]}", "seconds": 0.00019}
+{"id": "valid-00107", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}, {\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}, {\"type\": \"policy\", \"quote\": \"Your right to return ends after 7 days.\"}]}", "seconds": 0.00018}
+{"id": "valid-00108", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00109", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The delivery was completed on 20 April.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is €34.94.\"}]}", "seconds": 0.00017}
+{"id": "valid-00110", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your payment was 58.40 euros.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 6 months.\"}]}", "seconds": 0.00018}
+{"id": "valid-00111", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 94.45 EUR.\"}, {\"type\": \"item\", \"quote\": \"What you bought is five chess sets.\"}]}", "seconds": 0.00018}
+{"id": "valid-00112", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 3 years.\"}]}", "seconds": 0.00016}
+{"id": "valid-00113", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00017}
+{"id": "valid-00114", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 45.99 euros.\"}, {\"type\": \"date\", \"quote\": \"We dispatched it on 27 October.\"}, {\"type\": \"amount\", \"quote\": \"Your payment was 395.00 euros.\"}]}", "seconds": 0.00018}
+{"id": "valid-00115", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 32.90 EUR.\"}]}", "seconds": 0.00017}
+{"id": "valid-00116", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is two chess sets.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 24 months.\"}]}", "seconds": 0.00019}
+{"id": "valid-00117", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}, {\"type\": \"policy\", \"quote\": \"Your right to return ends after two weeks.\"}]}", "seconds": 0.00019}
+{"id": "valid-00118", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 2 chess sets.\"}]}", "seconds": 0.00018}
+{"id": "valid-00119", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 5 garden chairs.\"}, {\"type\": \"policy\", \"quote\": \"Your right to return ends after 90 days.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is 100.85 EUR.\"}]}", "seconds": 0.00018}
+{"id": "valid-00120", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is €71.45.\"}]}", "seconds": 0.00018}
+{"id": "valid-00121", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00122", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00123", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 60.99 EUR.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 4 hair dryers.\"}]}", "seconds": 0.00019}
+{"id": "valid-00124", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00125", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Your right to return ends after 90 days.\"}]}", "seconds": 0.00016}
+{"id": "valid-00126", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00127", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Your right to return ends after 90 days.\"}, {\"type\": \"date\", \"quote\": \"The order was made on 13 March.\"}, {\"type\": \"item\", \"quote\": \"What you bought is a travel pillow.\"}]}", "seconds": 0.00018}
+{"id": "valid-00128", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00129", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your payment was 51.99 EUR.\"}]}", "seconds": 0.00017}
+{"id": "valid-00130", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00131", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00132", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 100.80 EUR.\"}, {\"type\": \"date\", \"quote\": \"We dispatched it on 2026-07-25.\"}]}", "seconds": 0.00017}
+{"id": "valid-00133", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 7.99 euros.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00017}
+{"id": "valid-00134", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on 1 Apr.\"}]}", "seconds": 0.00018}
+{"id": "valid-00135", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 2 April.\"}, {\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}]}", "seconds": 0.00018}
+{"id": "valid-00136", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00137", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is one travel pillow.\"}, {\"type\": \"date\", \"quote\": \"We dispatched it on Thursday, 28 May.\"}]}", "seconds": 0.00017}
+{"id": "valid-00138", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 2026-06-12.\"}, {\"type\": \"policy\", \"quote\": \"Your right to return ends after 14 days.\"}]}", "seconds": 0.00017}
+{"id": "valid-00139", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 60 months.\"}, {\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}]}", "seconds": 0.00017}
+{"id": "valid-00140", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for three years.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 2 garden chairs.\"}]}", "seconds": 0.00017}
+{"id": "valid-00141", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Your purchase dates back to 11 February.\"}]}", "seconds": 0.00016}
+{"id": "valid-00142", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}, {\"type\": \"date\", \"quote\": \"It arrived at your address on 21 February.\"}]}", "seconds": 0.00017}
+{"id": "valid-00143", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier estimates delivery on Friday, 27 February.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is €212.94.\"}]}", "seconds": 0.00017}
+{"id": "valid-00144", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 38.40 euros.\"}]}", "seconds": 0.00017}
+{"id": "valid-00145", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 85.90 euros.\"}, {\"type\": \"amount\", \"quote\": \"Your payment was €124.89.\"}, {\"type\": \"date\", \"quote\": \"The order was made on Monday, 25 May.\"}, {\"type\": \"policy\", \"quote\": \"Your right to return ends after 90 days.\"}]}", "seconds": 0.00018}
+{"id": "valid-00146", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on June 14.\"}]}", "seconds": 0.00017}
+{"id": "valid-00147", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The delivery charge was 14.95 EUR.\"}]}", "seconds": 0.00016}
+{"id": "valid-00148", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for one year.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 2 chess sets.\"}]}", "seconds": 0.00019}
+{"id": "valid-00149", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for three years.\"}, {\"type\": \"item\", \"quote\": \"What you bought is three garden chairs.\"}]}", "seconds": 0.00017}
+{"id": "valid-00150", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 6 months.\"}]}", "seconds": 0.00017}
+{"id": "valid-00151", "text": "{\"contradictions\": []}", "seconds": 0.00015}
+{"id": "valid-00152", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your payment was 22.40 euros.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 6 months.\"}]}", "seconds": 0.00029}
+{"id": "valid-00153", "text": "{\"contradictions\": []}", "seconds": 0.0002}
+{"id": "valid-00154", "text": "{\"contradictions\": []}", "seconds": 0.00018}
+{"id": "valid-00155", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00156", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on 2026-06-09.\"}]}", "seconds": 0.00018}
+{"id": "valid-00157", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on 5 Jul.\"}]}", "seconds": 0.00019}
+{"id": "valid-00158", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid €9.90.\"}, {\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 0.00018}
+{"id": "valid-00159", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We dispatched it on 2026-03-11.\"}, {\"type\": \"amount\", \"quote\": \"You wrote that you paid 80.99 EUR.\"}]}", "seconds": 0.00019}
+{"id": "valid-00160", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}, {\"type\": \"amount\", \"quote\": \"Your payment was 81.40 EUR.\"}]}", "seconds": 0.00018}
+{"id": "valid-00161", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 1 chess set.\"}]}", "seconds": 0.00018}
+{"id": "valid-00162", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"We dispatched it on 2026-11-12.\"}]}", "seconds": 0.00017}
+{"id": "valid-00163", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on Friday, 17 April.\"}]}", "seconds": 0.00017}
+{"id": "valid-00164", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It arrived at your address on 10 May 2026.\"}, {\"type\": \"item\", \"quote\": \"What you bought is one travel pillow.\"}]}", "seconds": 0.0002}
+{"id": "valid-00165", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00166", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 18 February.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is 177.50 EUR.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 18 months.\"}]}", "seconds": 0.00018}
+{"id": "valid-00167", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00168", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The carrier collected it on 19 November.\"}]}", "seconds": 0.00018}
+{"id": "valid-00169", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00170", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The delivery was completed on 2026-08-02.\"}]}", "seconds": 0.00019}
+{"id": "valid-00171", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Your right to return ends after 14 days.\"}]}", "seconds": 0.00018}
+{"id": "valid-00172", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 14.50 euros.\"}, {\"type\": \"date\", \"quote\": \"It arrived at your address on 2026-04-10.\"}]}", "seconds": 0.00018}
+{"id": "valid-00173", "text": "{\"contradictions\": []}", "seconds": 0.00016}
+{"id": "valid-00174", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The delivery was completed on 16 June.\"}]}", "seconds": 0.00016}
+{"id": "valid-00175", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 3 hair dryers.\"}]}", "seconds": 0.00018}
+{"id": "valid-00176", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Your right to return ends after 14 days.\"}, {\"type\": \"amount\", \"quote\": \"Your payment was 216.45 EUR.\"}]}", "seconds": 0.00018}
+{"id": "valid-00177", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00018}
+{"id": "valid-00178", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is a travel pillow.\"}, {\"type\": \"date\", \"quote\": \"The carrier estimates delivery on Sunday, 19 July.\"}]}", "seconds": 0.00018}
+{"id": "valid-00179", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 13.85 euros.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 1 travel pillow.\"}, {\"type\": \"date\", \"quote\": \"The carrier collected it on 10 Apr.\"}]}", "seconds": 0.00018}
+{"id": "valid-00180", "text": "{\"contradictions\": []}", "seconds": 0.00017}
+{"id": "valid-00181", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 2 travel pillows.\"}, {\"type\": \"date\", \"quote\": \"The order was made on Sunday, 7 June.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is 53.90 EUR.\"}]}", "seconds": 0.00018}
+{"id": "valid-00182", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 1 hair dryer.\"}, {\"type\": \"date\", \"quote\": \"The carrier estimates delivery on 23 November 2026.\"}, {\"type\": \"item\", \"quote\": \"The cancellation of your order is complete.\"}]}", "seconds": 0.00017}
+{"id": "valid-00183", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Warranty claims are possible for two years.\"}]}", "seconds": 0.00018}
+{"id": "valid-00184", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your payment was 169.80 euros.\"}]}", "seconds": 0.00018}
+{"id": "valid-00185", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid 26.99 EUR.\"}, {\"type\": \"date\", \"quote\": \"The carrier collected it on Tuesday, 16 June.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 24 months.\"}]}", "seconds": 0.00018}
+{"id": "valid-00186", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You wrote that you paid €6.90.\"}]}", "seconds": 0.00017}
+{"id": "valid-00187", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is 1 garden chair.\"}, {\"type\": \"policy\", \"quote\": \"Your right to return ends after 14 days.\"}, {\"type\": \"date\", \"quote\": \"The order was made on 14 October.\"}]}", "seconds": 0.00018}
+{"id": "valid-00188", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Your purchase dates back to 16 August 2026.\"}]}", "seconds": 0.00017}
+{"id": "valid-00189", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on 15 February 2026.\"}, {\"type\": \"amount\", \"quote\": \"You wrote that you paid 43.99 EUR.\"}]}", "seconds": 0.00017}
+{"id": "valid-00190", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 25 Aug.\"}]}", "seconds": 0.00019}
+{"id": "valid-00191", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is €98.45.\"}, {\"type\": \"item\", \"quote\": \"What you bought is 4 hair dryers.\"}, {\"type\": \"date\", \"quote\": \"We dispatched it on Friday, 20 March.\"}]}", "seconds": 0.00018}
+{"id": "valid-00192", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It is scheduled to reach you on October 9.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is €103.\"}]}", "seconds": 0.00017}
+{"id": "valid-00193", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 22 Sep.\"}, {\"type\": \"amount\", \"quote\": \"The amount you paid is €152.00.\"}, {\"type\": \"amount\", \"quote\": \"You wrote that you paid 80.99 EUR.\"}]}", "seconds": 0.00019}
+{"id": "valid-00194", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your payment was €404.40.\"}]}", "seconds": 0.00017}
+{"id": "valid-00195", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The amount you paid is 155.00 EUR.\"}, {\"type\": \"status\", \"quote\": \"Your order is waiting to be picked up by the carrier.\"}]}", "seconds": 0.00019}
+{"id": "valid-00196", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The order was made on 2026-07-05.\"}, {\"type\": \"amount\", \"quote\": \"Your payment was €22.40.\"}, {\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 0.00017}
+{"id": "valid-00197", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What you bought is three chess sets.\"}, {\"type\": \"date\", \"quote\": \"The order was made on September 22.\"}]}", "seconds": 0.00017}
+{"id": "valid-00198", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your payment was 228.90 EUR.\"}, {\"type\": \"policy\", \"quote\": \"Warranty claims are possible for 3 months.\"}, {\"type\": \"item\", \"quote\": \"There is a new voucher in your account from us.\"}]}", "seconds": 0.00017}
+{"id": "valid-00199", "text": "{\"contradictions\": []}", "seconds": 0.00017}
