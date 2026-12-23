@@ -124,7 +124,9 @@ COMPANIES = {
         "Marbeck Tools|GmbH", "Quillon Textiles|Sp. z o.o.", "Aldermoor Bank|S.A.",
         "Fennick Robotics|Ltd", "Sorrelby Farms|Sp. z o.o.", "Vantiro Telecom|S.A.",
     ],
-    "valid": ["Ostrelle Glass|Ltd", "Harrowfen Ports|S.A.", "Lumbrick Homes|GmbH", "Teveron Labs|Ltd"],
+    "valid": [
+        "Ostrelle Glass|Ltd", "Harrowfen Ports|S.A.", "Lumbrick Homes|GmbH", "Teveron Labs|Ltd",
+    ],
     "test": [
         "Ravensholt Marine|Ltd", "Eskamira Games|Sp. z o.o.", "Coldbrook Rail|GmbH",
         "Yarrowmint Dairy|S.A.", "Pentlow Archives|Ltd", "Uldane Networks|S.A.",
