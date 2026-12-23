@@ -1,8 +1,13 @@
 from datetime import date
 
+import mlx.core as mx
 import pytest
 
 from reply_guard.schema import Order
+
+# The M5 GPU multiplies matrices with less precision than 32 bits promise (errors up to 0.02
+# were measured on layers this small). On the CPU the tests can demand exact formulas.
+mx.set_default_device(mx.cpu)
 
 
 @pytest.fixture

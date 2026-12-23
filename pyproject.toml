@@ -10,8 +10,13 @@ dependencies = []
 [project.scripts]
 reply-guard = "reply_guard.cli:main"
 
+[project.optional-dependencies]
+train = ["mlx-lm==0.32.2; sys_platform == 'darwin'"]
+
 [dependency-groups]
 dev = [
+    "mlx>=0.32.2; sys_platform == 'darwin'",
+    "mlx[cpu]>=0.32.2; sys_platform == 'linux'",
     "pytest>=8",
     "ruff>=0.8",
     "scikit-learn>=1.9.1",
