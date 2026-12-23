@@ -3,17 +3,28 @@
 from __future__ import annotations
 
 import argparse
+import json
+import statistics
+import time
 from pathlib import Path
 
+from audit_lora.baselines import BASELINES
 from audit_lora.generate import make_split
-from audit_lora.schema import Example
+from audit_lora.metrics import score
+from audit_lora.schema import Example, dump_findings, parse_findings
+from audit_lora.store import RESULTS, Answer, load_answers, save_answers
 
 DATA = Path("data")
 SIZES = {"train": 4000, "valid": 200, "test": 400}
+EVAL_SPLITS = ("valid", "test", "challenge")
 
 
 def load(path: Path) -> list[Example]:
     return [Example.from_json(line) for line in path.read_text(encoding="utf-8").splitlines()]
+
+
+def load_split(split: str) -> list[Example]:
+    return load(DATA / ("" if split == "challenge" else "generated") / f"{split}.jsonl")
 
 
 def cmd_data(args: argparse.Namespace) -> None:
@@ -27,6 +38,43 @@ def cmd_data(args: argparse.Namespace) -> None:
         print(f"{split}: {size} reports, {clean} without contradictions")
 
 
+def cmd_baseline(args: argparse.Namespace) -> None:
+    system = BASELINES[args.name]()
+    system.fit(load_split("train"))
+    for split in args.splits:
+        answers = []
+        for example in load_split(split):
+            began = time.perf_counter()
+            text = dump_findings(system.predict(example))
+            answers.append(Answer(example.id, text, round(time.perf_counter() - began, 5)))
+        print(save_answers(system.name, split, answers))
+
+
+def cmd_score(args: argparse.Namespace) -> None:
+    summary = {}
+    for split in args.splits:
+        examples = load_split(split)
+        for path in sorted(RESULTS.glob(f"*/{split}.jsonl")):
+            system = path.parent.name
+            by_id = {a.id: a for a in load_answers(system, split)}
+            if set(by_id) != {e.id for e in examples}:
+                raise SystemExit(f"{path} does not cover the {split} split exactly")
+            answers = [by_id[e.id] for e in examples]
+            row = score(examples, [parse_findings(a.text) for a in answers])
+            row["median_seconds"] = round(statistics.median(a.seconds for a in answers), 4)
+            summary.setdefault(split, {})[system] = row
+
+    for split, systems in summary.items():
+        print(f"\n{split}\n{'system':<16}{'P':>7}{'R':>7}{'F1':>7}  {'95% CI':<16}{'alarms':>7}")
+        for system, r in sorted(systems.items(), key=lambda kv: -kv[1]["f1"]):
+            low, high = r["f1_95ci"]
+            print(
+                f"{system:<16}{r['precision']:>7.3f}{r['recall']:>7.3f}{r['f1']:>7.3f}"
+                f"  {low:.3f}-{high:.3f}     {r['false_alarm_rate']:>7.3f}"
+            )
+    (RESULTS / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="audit-lora")
     commands = parser.add_subparsers(required=True)
@@ -34,6 +82,15 @@ def main() -> None:
     data = commands.add_parser("data", help="write the synthetic splits")
     data.add_argument("--seed", type=int, default=7)
     data.set_defaults(run=cmd_data)
+
+    baseline = commands.add_parser("baseline", help="run a system without a language model")
+    baseline.add_argument("name", choices=BASELINES)
+    baseline.add_argument("--splits", nargs="+", choices=EVAL_SPLITS, default=EVAL_SPLITS)
+    baseline.set_defaults(run=cmd_baseline)
+
+    scoring = commands.add_parser("score", help="score all stored answers")
+    scoring.add_argument("--splits", nargs="+", choices=EVAL_SPLITS, default=EVAL_SPLITS)
+    scoring.set_defaults(run=cmd_score)
 
     args = parser.parse_args()
     args.run(args)
