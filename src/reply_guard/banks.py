@@ -102,6 +102,8 @@ QUESTIONS = {
 }
 
 # {v} is a value that may be true or false. The key after the topic says which value.
+# Policy and item sentences are used for cancelled orders too, so they must not presuppose that
+# something was packed or will arrive.
 CLAIMS = {
     "train": {
         "date.ordered": [
@@ -195,7 +197,7 @@ CLAIMS = {
             "Your right to return ends after {v}.",
         ],
         "policy.warranty": ["Warranty claims are possible for {v}."],
-        "item": ["What you bought is {v}.", "The package holds {v}."],
+        "item": ["What you bought is {v}.", "Your purchase was {v}."],
     },
     "test": {
         "date.ordered": [
@@ -227,7 +229,7 @@ CLAIMS = {
         "amount.refund": ["We sent {v} back to your card.", "{v} was credited back to you."],
         "policy.return": [
             "If you are not happy with it, you get {v} to bring it back.",
-            "Once it arrives, the clock for returns runs for {v}.",
+            "The clock for returns runs for {v} from the day of delivery.",
             "We take it back for {v}, no questions asked.",
         ],
         "policy.warranty": [
@@ -236,9 +238,9 @@ CLAIMS = {
             "The guarantee on it runs for {v}.",
         ],
         "item": [
-            "In the box you will find {v}.",
+            "What you picked was {v}.",
             "The basket you checked out had {v} in it.",
-            "We packed {v} for you.",
+            "Your choice was {v}.",
         ],
     },
 }
