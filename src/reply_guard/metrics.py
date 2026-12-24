@@ -69,6 +69,12 @@ def _count(rows: list[tuple[Example, Parsed]], *, typed: bool = True) -> Counts:
     )
 
 
+def _has_extra(example: Example, answer: Parsed) -> bool:
+    """Whether any finding points at a sentence that is fine. A wrong type does not count."""
+    right_sentence = match(answer.findings, example.findings, typed=False)
+    return len(answer.findings) > len(right_sentence)
+
+
 def _interval(rows: list[tuple[Example, Parsed]], samples: int = 1000) -> list[float]:
     """95 % bootstrap interval for F1, resampling whole replies."""
     rng = random.Random(0)
@@ -93,6 +99,7 @@ def score(examples: list[Example], answers: list[Parsed]) -> dict:
     rows = list(zip(examples, answers, strict=True))
     total = _count(rows)
     clean = [p for e, p in rows if not e.findings]
+    flawed = [(e, p) for e, p in rows if e.findings]
     quotes = [(f.quote, e.reply) for e, p in rows for f in p.findings]
 
     per_type = {}
@@ -121,6 +128,11 @@ def score(examples: list[Example], answers: list[Parsed]) -> dict:
         # Correct replies that were flagged anyway: each one is a customer kept waiting.
         "false_alarm_rate": round(sum(bool(p.findings) for p in clean) / len(clean), 3)
         if clean
+        else None,
+        # Flawed replies where a sound sentence was flagged as well. False alarms on correct
+        # replies alone make a system look better than its users would find it.
+        "extra_finding_rate": round(sum(_has_extra(e, p) for e, p in flawed) / len(flawed), 3)
+        if flawed
         else None,
         "valid_json": round(sum(p.valid for p in answers) / len(answers), 3),
         "quotes_verbatim": round(sum(q in r for q, r in quotes) / len(quotes), 3)

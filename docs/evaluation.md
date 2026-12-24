@@ -11,6 +11,7 @@ neither does reporting the same sentence twice.
 |---|---|
 | precision, recall, F1 | micro-averaged over findings; F1 has a 95 % bootstrap interval over replies |
 | `false_alarm_rate` | share of correct replies with any finding |
+| `extra_finding_rate` | share of flawed replies where a sound sentence was flagged too |
 | `f1_ignoring_type` | separates "found the wrong sentence" from "found it, named it wrongly" |
 | `quotes_verbatim` | share of quotes that really occur in the reply |
 | `valid_json` | an unparseable answer counts as finding nothing |

@@ -107,12 +107,14 @@ def cmd_score(args: argparse.Namespace) -> None:
             summary.setdefault(split, {})[system] = row
 
     for split, systems in summary.items():
-        print(f"\n{split}\n{'system':<16}{'P':>7}{'R':>7}{'F1':>7}  {'95% CI':<16}{'alarms':>7}")
+        header = f"{'P':>7}{'R':>7}{'F1':>7}  {'95% CI':<16}{'alarms':>7}{'extra':>7}"
+        print(f"\n{split}\n{'system':<16}{header}")
         for system, r in sorted(systems.items(), key=lambda kv: -kv[1]["f1"]):
             low, high = r["f1_95ci"]
             print(
                 f"{system:<16}{r['precision']:>7.3f}{r['recall']:>7.3f}{r['f1']:>7.3f}"
-                f"  {low:.3f}-{high:.3f}     {r['false_alarm_rate']:>7.3f}"
+                f"  {low:.3f}-{high:.3f}     "
+                f"{r['false_alarm_rate']:>7.3f}{r['extra_finding_rate']:>7.3f}"
             )
     (RESULTS / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
 

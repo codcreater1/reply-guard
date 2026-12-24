@@ -1,0 +1,9 @@
+{"trainable": 2490368, "total": 1546204672, "epochs": 1, "batch_size": 4, "learning_rate": 0.0002, "warmup_share": 0.05, "weight_decay": 0.01, "max_grad_norm": 1.0, "evaluations": 8, "seed": 7, "lora": {"rank": 16, "alpha": 32.0, "dropout": 0.05, "last_layers": 16, "targets": ["self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_attn.o_proj"]}}
+{"step": 125, "steps": 1000, "train_loss": 0.12026, "valid_loss": 0.10871, "saved": true, "minutes": 4.3, "peak_gb": 4.4}
+{"step": 250, "steps": 1000, "train_loss": 0.05049, "valid_loss": 0.06109, "saved": true, "minutes": 10.1, "peak_gb": 4.4}
+{"step": 375, "steps": 1000, "train_loss": 0.02476, "valid_loss": 0.04877, "saved": true, "minutes": 16.7, "peak_gb": 4.4}
+{"step": 500, "steps": 1000, "train_loss": 0.01543, "valid_loss": 0.05199, "saved": false, "minutes": 22.5, "peak_gb": 4.4}
+{"step": 625, "steps": 1000, "train_loss": 0.01064, "valid_loss": 0.05333, "saved": false, "minutes": 28.4, "peak_gb": 4.4}
+{"step": 750, "steps": 1000, "train_loss": 0.00541, "valid_loss": 0.06343, "saved": false, "minutes": 34.2, "peak_gb": 4.4}
+{"step": 875, "steps": 1000, "train_loss": 0.00729, "valid_loss": 0.05776, "saved": false, "minutes": 40.1, "peak_gb": 4.4}
+{"step": 1000, "steps": 1000, "train_loss": 0.00645, "valid_loss": 0.05559, "saved": false, "minutes": 45.9, "peak_gb": 4.4}

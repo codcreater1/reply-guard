@@ -45,6 +45,14 @@ def test_a_finding_on_a_correct_reply_is_a_false_alarm(clean):
     assert s["false_alarm_rate"] == 1
 
 
+def test_extra_findings_in_a_flawed_reply_are_counted(dirty, clean):
+    greeting = Finding("status", "Thanks for writing to us today.")
+    s = score([dirty, clean], [answer(*dirty.findings, greeting), answer()])
+    assert s["extra_finding_rate"] == 1 and s["false_alarm_rate"] == 0
+    # The right sentence under the wrong name is a different mistake.
+    assert score([dirty], [answer(Finding("status", WRONG))])["extra_finding_rate"] == 0
+
+
 def test_invented_quotes_are_visible(dirty):
     s = score([dirty], [answer(Finding("date", "Handed over on 19 March"))])
     assert s["quotes_verbatim"] == 0
