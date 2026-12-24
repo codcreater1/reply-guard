@@ -25,6 +25,7 @@ training; the 50 challenge replies were written separately from the generator.
 | system | test F1 | false alarms | extra findings | challenge F1 | false alarms | extra findings |
 |---|---|---|---|---|---|---|
 | **1.5B, tuned with LoRA** | 0.72 (0.67–0.76) | 5 % | 38 % | 0.68 (0.52–0.82) | 4 % | 8 % |
+| 1.5B, untuned, 3 examples in the prompt | 0.05 (0.03–0.07) | 100 % | 87 % | 0.32 (0.17–0.47) | 100 % | 38 % |
 | 1.5B, untuned | 0.06 (0.04–0.09) | 82 % | 70 % | 0.19 (0.08–0.32) | 88 % | 58 % |
 | TF-IDF, never sees the record | 0.21 (0.17–0.24) | 77 % | 76 % | 0.42 (0.26–0.57) | 62 % | 15 % |
 | rules | 0.12 (0.08–0.16) | 32 % | 34 % | 0.64 (0.46–0.77) | 4 % | 0 % |
@@ -34,6 +35,8 @@ sentence was flagged as well.
 
 - **Tuning moves the same model from 0.06 to 0.72** on new sentence patterns, and it rarely flags a
   correct reply.
+- **Examples in the prompt do not replace it.** With three worked examples the untuned model scores
+  0.05 and flags every correct reply.
 - **On the challenge set it is not measurably better than rules.** Wording such as "lifetime
   warranty" or "arrived two weeks later" still gets past it.
 - **It names too many sentences** once a reply contains one real contradiction.

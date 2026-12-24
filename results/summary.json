@@ -218,6 +218,60 @@
       },
       "median_seconds": 0.341
     },
+    "base-3shot": {
+      "replies": 400,
+      "precision": 0.042,
+      "recall": 0.07,
+      "f1": 0.053,
+      "f1_95ci": [
+        0.032,
+        0.075
+      ],
+      "f1_ignoring_type": 0.123,
+      "false_alarm_rate": 1.0,
+      "extra_finding_rate": 0.874,
+      "valid_json": 0.998,
+      "quotes_verbatim": 0.734,
+      "per_type": {
+        "status": {
+          "precision": 0.063,
+          "recall": 0.15,
+          "f1": 0.089,
+          "gold": 40
+        },
+        "date": {
+          "precision": 0.015,
+          "recall": 0.036,
+          "f1": 0.021,
+          "gold": 56
+        },
+        "amount": {
+          "precision": 0.083,
+          "recall": 0.021,
+          "f1": 0.033,
+          "gold": 48
+        },
+        "policy": {
+          "precision": 0.043,
+          "recall": 0.167,
+          "f1": 0.069,
+          "gold": 48
+        },
+        "item": {
+          "precision": 0.25,
+          "recall": 0.018,
+          "f1": 0.034,
+          "gold": 55
+        },
+        "action": {
+          "precision": 0.042,
+          "recall": 0.059,
+          "f1": 0.049,
+          "gold": 51
+        }
+      },
+      "median_seconds": 0.674
+    },
     "lora-r16": {
       "replies": 400,
       "precision": 0.67,
@@ -435,6 +489,60 @@
         }
       },
       "median_seconds": 0.289
+    },
+    "base-3shot": {
+      "replies": 50,
+      "precision": 0.245,
+      "recall": 0.464,
+      "f1": 0.321,
+      "f1_95ci": [
+        0.175,
+        0.469
+      ],
+      "f1_ignoring_type": 0.444,
+      "false_alarm_rate": 1.0,
+      "extra_finding_rate": 0.385,
+      "valid_json": 1.0,
+      "quotes_verbatim": 0.66,
+      "per_type": {
+        "status": {
+          "precision": 0.3,
+          "recall": 0.5,
+          "f1": 0.375,
+          "gold": 6
+        },
+        "date": {
+          "precision": 0.1,
+          "recall": 0.167,
+          "f1": 0.125,
+          "gold": 6
+        },
+        "amount": {
+          "precision": 0.429,
+          "recall": 0.6,
+          "f1": 0.5,
+          "gold": 5
+        },
+        "policy": {
+          "precision": 0.375,
+          "recall": 0.75,
+          "f1": 0.5,
+          "gold": 4
+        },
+        "item": {
+          "precision": 0.333,
+          "recall": 0.667,
+          "f1": 0.444,
+          "gold": 3
+        },
+        "action": {
+          "precision": 0.083,
+          "recall": 0.25,
+          "f1": 0.125,
+          "gold": 4
+        }
+      },
+      "median_seconds": 0.696
     },
     "lora-r16": {
       "replies": 50,
