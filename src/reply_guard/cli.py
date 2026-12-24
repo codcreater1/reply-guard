@@ -11,12 +11,14 @@ from pathlib import Path
 from reply_guard.annotate import annotate, cohen_kappa, load_annotations, sentence_labels
 from reply_guard.baselines import BASELINES
 from reply_guard.generate import make_split
+from reply_guard.local import answer_all
 from reply_guard.metrics import score
 from reply_guard.schema import Example, dump_findings, parse_findings
 from reply_guard.store import RESULTS, Answer, load_answers, save_answers
 from reply_guard.text import sentences
 
 DATA = Path("data")
+ARTIFACTS = Path("artifacts")
 SIZES = {"train": 4000, "valid": 200, "test": 400}
 EVAL_SPLITS = ("valid", "test", "challenge")
 
@@ -50,6 +52,25 @@ def cmd_baseline(args: argparse.Namespace) -> None:
             text = dump_findings(system.predict(example))
             answers.append(Answer(example.id, text, round(time.perf_counter() - began, 5)))
         print(save_answers(system.name, split, answers))
+
+
+def cmd_train(args: argparse.Namespace) -> None:
+    from reply_guard.lora import LoraConfig
+    from reply_guard.train import TrainConfig, run
+
+    lora = LoraConfig(rank=args.rank, alpha=2.0 * args.rank)
+    config = TrainConfig(epochs=args.epochs, evaluations=args.evaluations)
+    out, log = ARTIFACTS / args.name, RESULTS / "training" / f"{args.name}.jsonl"
+    run(load_split("train")[: args.examples], load_split("valid"), lora, config, out, log)
+
+
+def cmd_local(args: argparse.Namespace) -> None:
+    # The first training replies that show each case: nothing wrong, one finding, several.
+    train = load_split("train") if args.shots else []
+    shots = [next(e for e in train if len(e.findings) == n) for n in range(args.shots)]
+    for split in args.splits:
+        answers = answer_all(load_split(split), args.adapter, shots)
+        print(save_answers(args.name, split, answers))
 
 
 def cmd_annotate(args: argparse.Namespace) -> None:
@@ -107,6 +128,21 @@ def main() -> None:
     baseline.add_argument("name", choices=BASELINES)
     baseline.add_argument("--splits", nargs="+", choices=EVAL_SPLITS, default=EVAL_SPLITS)
     baseline.set_defaults(run=cmd_baseline)
+
+    train = commands.add_parser("train", help="fine-tune with LoRA (Apple silicon)")
+    train.add_argument("name", help="name for the adapter and its log")
+    train.add_argument("--examples", type=int, help="use only the first N training replies")
+    train.add_argument("--rank", type=int, default=16)
+    train.add_argument("--epochs", type=int, default=1)
+    train.add_argument("--evaluations", type=int, default=8)
+    train.set_defaults(run=cmd_train)
+
+    local = commands.add_parser("local", help="run the local model, with or without an adapter")
+    local.add_argument("name", help="name for the results directory")
+    local.add_argument("--adapter", type=Path)
+    local.add_argument("--shots", type=int, default=0, choices=range(4))
+    local.add_argument("--splits", nargs="+", choices=EVAL_SPLITS, default=EVAL_SPLITS)
+    local.set_defaults(run=cmd_local)
 
     annotating = commands.add_parser("annotate", help="label the challenge set by hand")
     annotating.add_argument("name", help="your name, used for the file")
