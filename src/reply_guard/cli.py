@@ -10,6 +10,7 @@ from pathlib import Path
 
 from reply_guard.annotate import annotate, cohen_kappa, load_annotations, sentence_labels
 from reply_guard.baselines import BASELINES
+from reply_guard.errors import find_errors, report
 from reply_guard.generate import make_split
 from reply_guard.local import answer_all
 from reply_guard.metrics import score
@@ -116,6 +117,12 @@ def cmd_score(args: argparse.Namespace) -> None:
     (RESULTS / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
 
 
+def cmd_errors(args: argparse.Namespace) -> None:
+    answers = {a.id: parse_findings(a.text) for a in load_answers(args.system, args.split)}
+    examples = [e for e in load_split(args.split) if e.id in answers]
+    print(report([error for e in examples for error in find_errors(e, answers[e.id])]))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="reply-guard")
     commands = parser.add_subparsers(required=True)
@@ -155,6 +162,11 @@ def main() -> None:
     scoring = commands.add_parser("score", help="score all stored answers")
     scoring.add_argument("--splits", nargs="+", choices=EVAL_SPLITS, default=EVAL_SPLITS)
     scoring.set_defaults(run=cmd_score)
+
+    errors = commands.add_parser("errors", help="list what a system got wrong")
+    errors.add_argument("system", help="a directory name in results/")
+    errors.add_argument("--split", choices=EVAL_SPLITS, default="challenge")
+    errors.set_defaults(run=cmd_errors)
 
     args = parser.parse_args()
     args.run(args)
