@@ -15,6 +15,10 @@ neither does reporting the same sentence twice.
 | `quotes_verbatim` | share of quotes that really occur in the reply |
 | `valid_json` | an unparseable answer counts as finding nothing |
 
+**Read the intervals with care.** They describe chance among replies. Test replies are built from
+a few dozen sentence templates, so one template a system misreads shows up in many replies. For
+wording outside these templates the real uncertainty is larger than the interval says.
+
 ## Baselines
 
 - **rules**: regular expressions plus a comparison with the record, written from training
