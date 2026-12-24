@@ -1,0 +1,50 @@
+{"id": "challenge-01", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"2026-03-09\"}]}", "seconds": 0.281}
+{"id": "challenge-02", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"2026-03-09\"}]}", "seconds": 0.281}
+{"id": "challenge-03", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"You have a full month to decide. Unused machines go back to stock, used ones are refurbished.\"}]", "seconds": 0.294}
+{"id": "challenge-04", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The pump and the electronics are covered for five years. Descaling is not covered, and neither are the rubber seals.\"}]}", "seconds": 0.289}
+{"id": "challenge-05", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"the day they arrived\"}]}", "seconds": 0.281}
+{"id": "challenge-06", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"14 days after delivery\"}]}", "seconds": 0.289}
+{"id": "challenge-07", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"What did I pay again?\"}]}", "seconds": 0.281}
+{"id": "challenge-08", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You were charged €438.00 for this order.\"}]}", "seconds": 0.289}
+{"id": "challenge-09", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"2026-06-30\"}]}", "seconds": 0.289}
+{"id": "challenge-10", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"2026-06-30\"}]}", "seconds": 0.294}
+{"id": "challenge-11", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Shipped: not shipped\"}]}", "seconds": 0.294}
+{"id": "challenge-12", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Done, your order is cancelled. I also refunded the €249.00 to your card. You should see the money within a week.\"}]}", "seconds": 0.294}
+{"id": "challenge-13", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"The order was cancelled\"}]}", "seconds": 0.294}
+{"id": "challenge-14", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"I'm sorry, but we have not made any refund on this order. Please contact your bank.\"}]", "seconds": 0.294}
+{"id": "challenge-15", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Did I get everything back?\"}]}", "seconds": 0.294}
+{"id": "challenge-16", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your three pairs of hiking socks are on their way.\"}]}", "seconds": 0.294}
+{"id": "challenge-17", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"Mine is faulty.\"}, {\"type\": \"action\", \"quote\": \"We sent you a replacement for the faulty vacuum.\"}]}", "seconds": 0.289}
+{"id": "challenge-18", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"So far we have not sent a new vacuum, because we are waiting for your photos. Could you upload them today?\"}]}", "seconds": 0.289}
+{"id": "challenge-19", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"It has a two-year warranty.\"}]}", "seconds": 0.294}
+{"id": "challenge-20", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"12 December\"}]}", "seconds": 0.294}
+{"id": "challenge-21", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"One plate is broken!\"}]}", "seconds": 0.281}
+{"id": "challenge-22", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"One plate is broken!\"}]}", "seconds": 0.289}
+{"id": "challenge-23", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Returns are open for 100 days, so there is no rush.\"}]", "seconds": 0.281}
+{"id": "challenge-24", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"10 October\"}]}", "seconds": 0.289}
+{"id": "challenge-25", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"2026-11-05\"}]}", "seconds": 0.281}
+{"id": "challenge-26", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"15 November\"}]}", "seconds": 0.281}
+{"id": "challenge-27", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The 60 days apply to gift cards only; for your coat it is 30 days.\"}]", "seconds": 0.752}
+{"id": "challenge-28", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The website said 60 days for returns?\"}]}", "seconds": 0.289}
+{"id": "challenge-29", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Did you get it?\"}]}", "seconds": 0.752}
+{"id": "challenge-30", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Did you get it?\"}]}", "seconds": 0.281}
+{"id": "challenge-31", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The warranty is 24 months\"}]}", "seconds": 0.281}
+{"id": "challenge-32", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"What exactly did I order?\"}]}", "seconds": 0.289}
+{"id": "challenge-33", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"14 March\"}]}", "seconds": 0.289}
+{"id": "challenge-34", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Wasn't shipping supposed to be free?\"}]}", "seconds": 0.289}
+{"id": "challenge-35", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Wasn't shipping supposed to be free?\"}]}", "seconds": 0.281}
+{"id": "challenge-36", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Yes, the chair has a three-year warranty. It covers the gas spring, the frame and the wheels.\"}]}", "seconds": 0.294}
+{"id": "challenge-37", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The chair comes with a lifetime warranty. That is why many offices choose it.\"}]", "seconds": 0.294}
+{"id": "challenge-38", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"15 May\"}]}", "seconds": 0.281}
+{"id": "challenge-39", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"2026-05-15\"}]}", "seconds": 0.294}
+{"id": "challenge-40", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Do I need to do anything?\"}]}", "seconds": 0.294}
+{"id": "challenge-41", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Fifty-eight euros, including six euros for shipping.\"}]}\"", "seconds": 0.294}
+{"id": "challenge-42", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Fifty-eight euros plus six euros for shipping, so sixty-four in total.\"}]}", "seconds": 0.289}
+{"id": "challenge-43", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The 30 days began on 16 January, when the vacuum was delivered. Please write to us before sending it, since it is heavy.\"}]}", "seconds": 0.281}
+{"id": "challenge-44", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"I have opened a search with the carrier. They usually answer within three days.\"}]", "seconds": 0.289}
+{"id": "challenge-45", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"One winter coat, ordered on 29 October. If you want a second one in another size, please order it separately.\"}]}", "seconds": 0.289}
+{"id": "challenge-46", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"2026-11-05\"}]}", "seconds": 0.281}
+{"id": "challenge-47", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Return window: 14 days after delivery\"}]}", "seconds": 0.281}
+{"id": "challenge-48", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"I'm glad you like the headphones.\"}]}", "seconds": 0.289}
+{"id": "challenge-49", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Can you confirm my order?\"}]}", "seconds": 0.294}
+{"id": "challenge-50", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"is in the delivery.\"}]}", "seconds": 0.281}

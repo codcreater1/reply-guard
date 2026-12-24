@@ -1,5 +1,59 @@
 {
   "valid": {
+    "lora-r16": {
+      "replies": 200,
+      "precision": 0.66,
+      "recall": 0.84,
+      "f1": 0.739,
+      "f1_95ci": [
+        0.686,
+        0.784
+      ],
+      "f1_ignoring_type": 0.75,
+      "false_alarm_rate": 0.146,
+      "extra_finding_rate": 0.394,
+      "valid_json": 0.99,
+      "quotes_verbatim": 0.966,
+      "per_type": {
+        "status": {
+          "precision": 0.537,
+          "recall": 0.846,
+          "f1": 0.657,
+          "gold": 26
+        },
+        "date": {
+          "precision": 0.711,
+          "recall": 0.9,
+          "f1": 0.794,
+          "gold": 30
+        },
+        "amount": {
+          "precision": 0.491,
+          "recall": 0.963,
+          "f1": 0.65,
+          "gold": 27
+        },
+        "policy": {
+          "precision": 0.821,
+          "recall": 0.742,
+          "f1": 0.78,
+          "gold": 31
+        },
+        "item": {
+          "precision": 0.826,
+          "recall": 0.864,
+          "f1": 0.844,
+          "gold": 22
+        },
+        "action": {
+          "precision": 0.826,
+          "recall": 0.731,
+          "f1": 0.776,
+          "gold": 26
+        }
+      },
+      "median_seconds": 0.418
+    },
     "rules": {
       "replies": 200,
       "precision": 0.783,
@@ -11,6 +65,7 @@
       ],
       "f1_ignoring_type": 0.485,
       "false_alarm_rate": 0.062,
+      "extra_finding_rate": 0.067,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
@@ -64,6 +119,7 @@
       ],
       "f1_ignoring_type": 0.383,
       "false_alarm_rate": 0.708,
+      "extra_finding_rate": 0.75,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
@@ -108,6 +164,114 @@
     }
   },
   "test": {
+    "base": {
+      "replies": 400,
+      "precision": 0.059,
+      "recall": 0.07,
+      "f1": 0.064,
+      "f1_95ci": [
+        0.039,
+        0.091
+      ],
+      "f1_ignoring_type": 0.098,
+      "false_alarm_rate": 0.825,
+      "extra_finding_rate": 0.704,
+      "valid_json": 0.838,
+      "quotes_verbatim": 0.541,
+      "per_type": {
+        "status": {
+          "precision": 0.028,
+          "recall": 0.025,
+          "f1": 0.026,
+          "gold": 40
+        },
+        "date": {
+          "precision": 0.053,
+          "recall": 0.179,
+          "f1": 0.082,
+          "gold": 56
+        },
+        "amount": {
+          "precision": 0.214,
+          "recall": 0.125,
+          "f1": 0.158,
+          "gold": 48
+        },
+        "policy": {
+          "precision": 0.04,
+          "recall": 0.083,
+          "f1": 0.054,
+          "gold": 48
+        },
+        "item": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold": 55
+        },
+        "action": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold": 51
+        }
+      },
+      "median_seconds": 0.341
+    },
+    "lora-r16": {
+      "replies": 400,
+      "precision": 0.67,
+      "recall": 0.768,
+      "f1": 0.716,
+      "f1_95ci": [
+        0.674,
+        0.756
+      ],
+      "f1_ignoring_type": 0.741,
+      "false_alarm_rate": 0.052,
+      "extra_finding_rate": 0.383,
+      "valid_json": 1.0,
+      "quotes_verbatim": 0.991,
+      "per_type": {
+        "status": {
+          "precision": 0.676,
+          "recall": 0.625,
+          "f1": 0.649,
+          "gold": 40
+        },
+        "date": {
+          "precision": 0.505,
+          "recall": 0.857,
+          "f1": 0.636,
+          "gold": 56
+        },
+        "amount": {
+          "precision": 0.84,
+          "recall": 0.875,
+          "f1": 0.857,
+          "gold": 48
+        },
+        "policy": {
+          "precision": 0.576,
+          "recall": 0.792,
+          "f1": 0.667,
+          "gold": 48
+        },
+        "item": {
+          "precision": 0.935,
+          "recall": 0.782,
+          "f1": 0.851,
+          "gold": 55
+        },
+        "action": {
+          "precision": 0.688,
+          "recall": 0.647,
+          "f1": 0.667,
+          "gold": 51
+        }
+      },
+      "median_seconds": 0.368
+    },
     "rules": {
       "replies": 400,
       "precision": 0.157,
@@ -119,6 +283,7 @@
       ],
       "f1_ignoring_type": 0.118,
       "false_alarm_rate": 0.325,
+      "extra_finding_rate": 0.335,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
@@ -172,6 +337,7 @@
       ],
       "f1_ignoring_type": 0.233,
       "false_alarm_rate": 0.768,
+      "extra_finding_rate": 0.762,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
@@ -216,6 +382,114 @@
     }
   },
   "challenge": {
+    "base": {
+      "replies": 50,
+      "precision": 0.156,
+      "recall": 0.25,
+      "f1": 0.192,
+      "f1_95ci": [
+        0.078,
+        0.319
+      ],
+      "f1_ignoring_type": 0.219,
+      "false_alarm_rate": 0.875,
+      "extra_finding_rate": 0.577,
+      "valid_json": 0.88,
+      "quotes_verbatim": 0.467,
+      "per_type": {
+        "status": {
+          "precision": 0.2,
+          "recall": 0.167,
+          "f1": 0.182,
+          "gold": 6
+        },
+        "date": {
+          "precision": 0.235,
+          "recall": 0.667,
+          "f1": 0.348,
+          "gold": 6
+        },
+        "amount": {
+          "precision": 0.2,
+          "recall": 0.4,
+          "f1": 0.267,
+          "gold": 5
+        },
+        "policy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold": 4
+        },
+        "item": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold": 3
+        },
+        "action": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "gold": 4
+        }
+      },
+      "median_seconds": 0.289
+    },
+    "lora-r16": {
+      "replies": 50,
+      "precision": 0.842,
+      "recall": 0.571,
+      "f1": 0.681,
+      "f1_95ci": [
+        0.522,
+        0.816
+      ],
+      "f1_ignoring_type": 0.681,
+      "false_alarm_rate": 0.042,
+      "extra_finding_rate": 0.077,
+      "valid_json": 1.0,
+      "quotes_verbatim": 0.737,
+      "per_type": {
+        "status": {
+          "precision": 0.571,
+          "recall": 0.667,
+          "f1": 0.615,
+          "gold": 6
+        },
+        "date": {
+          "precision": 1.0,
+          "recall": 0.333,
+          "f1": 0.5,
+          "gold": 6
+        },
+        "amount": {
+          "precision": 1.0,
+          "recall": 0.6,
+          "f1": 0.75,
+          "gold": 5
+        },
+        "policy": {
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "gold": 4
+        },
+        "item": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "gold": 3
+        },
+        "action": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.857,
+          "gold": 4
+        }
+      },
+      "median_seconds": 0.301
+    },
     "rules": {
       "replies": 50,
       "precision": 0.875,
@@ -227,6 +501,7 @@
       ],
       "f1_ignoring_type": 0.682,
       "false_alarm_rate": 0.042,
+      "extra_finding_rate": 0.0,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
@@ -280,6 +555,7 @@
       ],
       "f1_ignoring_type": 0.507,
       "false_alarm_rate": 0.625,
+      "extra_finding_rate": 0.154,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
