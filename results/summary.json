@@ -55,15 +55,15 @@
     },
     "tfidf": {
       "replies": 200,
-      "precision": 0.251,
+      "precision": 0.228,
       "recall": 0.42,
-      "f1": 0.314,
+      "f1": 0.296,
       "f1_95ci": [
-        0.255,
-        0.371
+        0.238,
+        0.35
       ],
       "f1_ignoring_type": 0.383,
-      "false_alarm_rate": 0.688,
+      "false_alarm_rate": 0.708,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
@@ -80,9 +80,9 @@
           "gold": 30
         },
         "amount": {
-          "precision": 0.185,
+          "precision": 0.13,
           "recall": 0.444,
-          "f1": 0.261,
+          "f1": 0.202,
           "gold": 27
         },
         "policy": {
@@ -104,7 +104,7 @@
           "gold": 26
         }
       },
-      "median_seconds": 0.0002
+      "median_seconds": 0.0005
     }
   },
   "test": {
@@ -163,15 +163,15 @@
     },
     "tfidf": {
       "replies": 400,
-      "precision": 0.155,
-      "recall": 0.322,
-      "f1": 0.21,
+      "precision": 0.15,
+      "recall": 0.329,
+      "f1": 0.206,
       "f1_95ci": [
-        0.174,
-        0.242
+        0.173,
+        0.237
       ],
-      "f1_ignoring_type": 0.214,
-      "false_alarm_rate": 0.747,
+      "f1_ignoring_type": 0.233,
+      "false_alarm_rate": 0.768,
       "valid_json": 1.0,
       "quotes_verbatim": 1.0,
       "per_type": {
@@ -182,21 +182,21 @@
           "gold": 40
         },
         "date": {
-          "precision": 0.14,
+          "precision": 0.138,
           "recall": 0.661,
-          "f1": 0.231,
+          "f1": 0.228,
           "gold": 56
         },
         "amount": {
-          "precision": 0.3,
+          "precision": 0.221,
           "recall": 0.562,
-          "f1": 0.391,
+          "f1": 0.318,
           "gold": 48
         },
         "policy": {
-          "precision": 0.326,
-          "recall": 0.312,
-          "f1": 0.319,
+          "precision": 0.354,
+          "recall": 0.354,
+          "f1": 0.354,
           "gold": 48
         },
         "item": {
@@ -212,7 +212,7 @@
           "gold": 51
         }
       },
-      "median_seconds": 0.0002
+      "median_seconds": 0.0005
     }
   },
   "challenge": {
@@ -320,7 +320,7 @@
           "gold": 4
         }
       },
-      "median_seconds": 0.0002
+      "median_seconds": 0.0004
     }
   }
 }

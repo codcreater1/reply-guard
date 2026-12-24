@@ -25,7 +25,7 @@ training; the challenge set was written separately from the generator.
 | system | test F1 | test false alarms | challenge F1 | challenge false alarms |
 |---|---|---|---|---|
 | rules | 0.12 (0.08–0.16) | 32 % | 0.64 (0.46–0.77) | 4 % |
-| TF-IDF, never sees the record | 0.21 (0.17–0.24) | 75 % | 0.42 (0.26–0.57) | 62 % |
+| TF-IDF, never sees the record | 0.21 (0.17–0.24) | 77 % | 0.42 (0.26–0.57) | 62 % |
 
 Rules reach 0.99 on the wording they were written for and collapse on new wording. That gap is
 the reason to try a language model.
