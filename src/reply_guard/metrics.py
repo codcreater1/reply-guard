@@ -93,6 +93,29 @@ def _interval(rows: list[tuple[Example, Parsed]], samples: int = 1000) -> list[f
     return [round(scores[int(samples * 0.025)], 3), round(scores[int(samples * 0.975)], 3)]
 
 
+def f1_difference(
+    examples: list[Example], a: list[Parsed], b: list[Parsed], samples: int = 1000
+) -> tuple[float, list[float]]:
+    """F1 of ``a`` minus F1 of ``b`` with a paired 95 % bootstrap interval.
+
+    Both systems are resampled on the same replies, so a hard reply counts against both. This
+    can separate systems whose own intervals overlap.
+    """
+    counts = [(_count([(e, x)]), _count([(e, y)])) for e, x, y in zip(examples, a, b, strict=True)]
+
+    def difference(drawn: list[tuple[Counts, Counts]]) -> float:
+        first, second = (
+            Counts(sum(c.hit for c in s), sum(c.predicted for c in s), sum(c.gold for c in s)).f1
+            for s in zip(*drawn, strict=True)
+        )
+        return first - second
+
+    rng = random.Random(0)
+    drawn = sorted(difference(rng.choices(counts, k=len(counts))) for _ in range(samples))
+    low, high = drawn[int(samples * 0.025)], drawn[int(samples * 0.975)]
+    return round(difference(counts), 3), [round(low, 3), round(high, 3)]
+
+
 def score(examples: list[Example], answers: list[Parsed]) -> dict:
     if len(examples) != len(answers) or not examples:
         raise ValueError(f"{len(examples)} replies but {len(answers)} answers")

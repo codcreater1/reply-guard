@@ -1,6 +1,6 @@
 import pytest
 
-from reply_guard.metrics import same_passage, score
+from reply_guard.metrics import f1_difference, same_passage, score
 from reply_guard.schema import Example, Finding, Parsed
 
 WRONG = "It was handed to the carrier on 19 March."
@@ -56,6 +56,14 @@ def test_extra_findings_in_a_flawed_reply_are_counted(dirty, clean):
 def test_invented_quotes_are_visible(dirty):
     s = score([dirty], [answer(Finding("date", "Handed over on 19 March"))])
     assert s["quotes_verbatim"] == 0
+
+
+def test_paired_difference(dirty, clean):
+    examples = [dirty, clean] * 10
+    right = [answer(*e.findings) for e in examples]
+    silent = [answer() for _ in examples]
+    assert f1_difference(examples, right, silent) == (1, [1, 1])
+    assert f1_difference(examples, right, right) == (0, [0, 0])
 
 
 def test_quote_matching():

@@ -53,6 +53,40 @@ that was kept and measured.
 sentence with its first letter changed to a capital, not invented text. A case-insensitive search
 finds them.
 
+## Against large hosted models
+
+Asked on 23 and 24 December 2026 through Groq, with the prompt used for every model, temperature 0
+and no examples. Hosted models change, so the raw answers are in `results/`.
+
+| system | F1, 60 test replies | false alarms | extra findings | challenge F1 | false alarms |
+|---|---|---|---|---|---|
+| `qwen3.8-27b`, hosted | 0.81 (0.73–0.87) | 28 % | 37 % | 0.98 (0.95–1.00) | 0 % |
+| `gpt-oss-120b`, hosted | 0.77 (0.67–0.84) | 48 % | 31 % | 0.95 (0.90–1.00) | 0 % |
+| **1.5B, tuned with LoRA** | 0.69 (0.57–0.79) | 4 % | 46 % | 0.68 (0.52–0.82) | 4 % |
+
+Paired differences in F1, hosted minus tuned (`uv run reply-guard compare qwen3.8-27b lora-r16`):
+
+| | 60 test replies | challenge |
+|---|---|---|
+| `qwen3.8-27b` | +0.12 (0.01 to 0.22) | +0.30 (0.17 to 0.47) |
+| `gpt-oss-120b` | +0.08 (−0.04 to 0.18) | +0.27 (0.13 to 0.44) |
+
+**They fail differently.** The hosted models miss 1 and 2 of 51 contradictions in the test replies
+but flag sentences that claim nothing about this order: "Say the word and I will start a refund",
+"Our members get 90 days for returns, which does not apply to this order". The prompt says that
+offers are not contradictions. The tuned model misses 9 and gives 3 a wrong type.
+
+**What limits this comparison**
+
+- The training data contains offers and rules for other customers, in other words. The tuned model
+  knows these kinds of sentence; the hosted models saw only the prompt.
+- Both hosted models agree with almost every challenge label. The labels were written by a language
+  model too, so part of that agreement may be a shared way of reading.
+- Disagreements of the hosted models led to rewording four ambiguous templates. All systems were
+  measured again afterwards, but the hint came from these two.
+- Response times are not compared. One is a shared data centre, the other a laptop that answers in
+  batches.
+
 ## What follows
 
 More steps or a higher rank would fit the same templates better, which is not the problem. The next
