@@ -15,7 +15,8 @@ Findings  status   "Done, your order is cancelled."
 The question behind it: **can a 1.5B model, tuned with LoRA on a laptop, do this well enough to
 replace a call to a large hosted model?** Every answer is measured against simple baselines.
 
-**So far: tuning works, but it does not reach far beyond the wording it was trained on.**
+**Not yet.** Tuning lifts the small model from useless to usable on this task, but large hosted
+models still find clearly more once the wording is unfamiliar.
 
 ## Results
 
@@ -41,8 +42,28 @@ sentence was flagged as well.
   warranty" or "arrived two weeks later" still gets past it.
 - **It names too many sentences** once a reply contains one real contradiction.
 
-[Results and error analysis](docs/results.md) shows where it fails and what follows from that. A
-comparison with large hosted models comes next.
+### Against large hosted models
+
+Same prompt, same replies. The free API quota allows 100 requests a day, so this uses the first 60
+test replies.
+
+| system | F1, 60 test replies | false alarms | extra findings | challenge F1 | false alarms |
+|---|---|---|---|---|---|
+| `qwen3.8-27b`, hosted | 0.81 (0.73–0.87) | 28 % | 37 % | 0.98 (0.95–1.00) | 0 % |
+| `gpt-oss-120b`, hosted | 0.77 (0.67–0.84) | 48 % | 31 % | 0.95 (0.90–1.00) | 0 % |
+| **1.5B, tuned with LoRA** | 0.69 (0.57–0.79) | 4 % | 46 % | 0.68 (0.52–0.82) | 4 % |
+
+- **On the challenge set the hosted models are far ahead**, by about 0.3 F1. They miss nothing there;
+  the small model misses 12 of 28 contradictions.
+- **On the test replies the gap is small**: 0.12 for `qwen3.8-27b` (95 % interval 0.01 to 0.22) and
+  0.08 for `gpt-oss-120b`, which could be chance (−0.04 to 0.18).
+- **Fewer false alarms, with a home advantage.** The small model was trained on the same kinds of
+  harmless sentences, in other words. On the challenge set that advantage is gone.
+
+With these numbers the hosted model is the better checker. The small one is an option where customer
+data must not leave the building.
+
+[Results and error analysis](docs/results.md) shows where each fails and what follows from that.
 
 ## How it works
 
