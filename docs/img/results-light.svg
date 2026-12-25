@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1030 392" role="img" aria-label="F1 of seven systems on test and challenge replies; the table below has the numbers" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="262" y="28" font-size="17" fill="#191919" font-weight="700" text-anchor="start">60 replies in new sentence patterns</text>
+<text x="262" y="50" font-size="14" fill="#666666" font-weight="400" text-anchor="start">F1 with 95 % interval</text>
+<line x1="262.0" x2="262.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="262.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="337.0" x2="337.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="337.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">0.25</text>
+<line x1="412.0" x2="412.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="412.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">0.50</text>
+<line x1="487.0" x2="487.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="487.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">0.75</text>
+<line x1="562.0" x2="562.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="562.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">1.00</text>
+<line x1="481.0" x2="524.2" y1="92" y2="92" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="503.8" cy="92" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="97" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.81</text>
+<line x1="463.9" x2="513.4" y1="132" y2="132" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="491.8" cy="132" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="137" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.77</text>
+<line x1="433.3" x2="500.2" y1="172" y2="172" stroke="#257de0" stroke-width="2" stroke-linecap="round"/><circle cx="469.0" cy="172" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="177" font-size="15" fill="#191919" font-weight="700" text-anchor="start">0.69</text>
+<line x1="262.0" x2="310.9" y1="212" y2="212" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="285.7" cy="212" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="217" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.08</text>
+<line x1="307.0" x2="360.7" y1="252" y2="252" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="335.5" cy="252" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="257" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.24</text>
+<line x1="262.0" x2="285.7" y1="292" y2="292" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="271.6" cy="292" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="297" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.03</text>
+<line x1="262.0" x2="279.7" y1="332" y2="332" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="267.7" cy="332" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="578" y="337" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.02</text>
+<text x="662" y="28" font-size="17" fill="#191919" font-weight="700" text-anchor="start">50 individually written replies</text>
+<text x="662" y="50" font-size="14" fill="#666666" font-weight="400" text-anchor="start">F1 with 95 % interval</text>
+<line x1="662.0" x2="662.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="662.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">0.00</text>
+<line x1="737.0" x2="737.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="737.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">0.25</text>
+<line x1="812.0" x2="812.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="812.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">0.50</text>
+<line x1="887.0" x2="887.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="887.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">0.75</text>
+<line x1="962.0" x2="962.0" y1="68" y2="358" stroke="#e6e6e6"/>
+<text x="962.0" y="380" font-size="13" fill="#666666" font-weight="400" text-anchor="middle">1.00</text>
+<line x1="946.7" x2="962.0" y1="92" y2="92" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="956.6" cy="92" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="978" y="97" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.98</text>
+<line x1="931.1" x2="962.0" y1="132" y2="132" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="946.7" cy="132" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="978" y="137" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.95</text>
+<line x1="818.6" x2="906.8" y1="172" y2="172" stroke="#257de0" stroke-width="2" stroke-linecap="round"/><circle cx="866.3" cy="172" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="978" y="177" font-size="15" fill="#191919" font-weight="700" text-anchor="start">0.68</text>
+<line x1="799.1" x2="893.9" y1="212" y2="212" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="852.8" cy="212" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="978" y="217" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.64</text>
+<line x1="740.3" x2="832.4" y1="252" y2="252" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="787.4" cy="252" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="978" y="257" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.42</text>
+<line x1="714.5" x2="802.7" y1="292" y2="292" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="758.3" cy="292" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="978" y="297" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.32</text>
+<line x1="685.4" x2="757.7" y1="332" y2="332" stroke="#8b949e" stroke-width="2" stroke-linecap="round"/><circle cx="719.6" cy="332" r="5" fill="#8b949e" stroke="#ffffff" stroke-width="2"/>
+<text x="978" y="337" font-size="15" fill="#666666" font-weight="400" text-anchor="start">0.19</text>
+<text x="232" y="97" font-size="15" fill="#191919" font-weight="400" text-anchor="end">qwen3.8-27b, hosted</text>
+<text x="232" y="137" font-size="15" fill="#191919" font-weight="400" text-anchor="end">gpt-oss-120b, hosted</text>
+<text x="232" y="177" font-size="15" fill="#191919" font-weight="700" text-anchor="end">1.5B, tuned with LoRA</text>
+<text x="232" y="217" font-size="15" fill="#191919" font-weight="400" text-anchor="end">Hand-written rules</text>
+<text x="232" y="257" font-size="15" fill="#191919" font-weight="400" text-anchor="end">TF-IDF, no record</text>
+<text x="232" y="297" font-size="15" fill="#191919" font-weight="400" text-anchor="end">1.5B, untuned, 3 examples</text>
+<text x="232" y="337" font-size="15" fill="#191919" font-weight="400" text-anchor="end">1.5B, untuned</text>
+</svg>
