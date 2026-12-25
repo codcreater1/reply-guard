@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 344" role="img" aria-label="One attention weight as a large frozen plate next to two thin trained strips, to scale" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<polygon points="330,23.0 694.8,86.4 502.8,249.6 138.0,186.2" fill="#4a5568"/><polygon points="694.8,86.4 502.8,249.6 502.8,266.6 694.8,103.4" fill="#2b3444"/><polygon points="138.0,186.2 502.8,249.6 502.8,266.6 138.0,203.2" fill="#364154"/>
+<polygon points="755.6,96.9 759.4,97.6 567.4,260.8 563.6,260.1" fill="#7db4f7"/><polygon points="759.4,97.6 567.4,260.8 567.4,277.8 759.4,114.6" fill="#1f62b0"/><polygon points="563.6,260.1 567.4,260.8 567.4,277.8 563.6,277.1" fill="#338ced"/>
+<polygon points="808.8,106.2 1173.6,169.5 1171.6,171.2 806.8,107.9" fill="#7db4f7"/><polygon points="1173.6,169.5 1171.6,171.2 1171.6,188.2 1173.6,186.5" fill="#1f62b0"/><polygon points="806.8,107.9 1171.6,171.2 1171.6,188.2 806.8,124.9" fill="#338ced"/>
+<text x="40" y="304" font-size="18" font-weight="700" fill="#efefef">W, frozen</text><text x="40" y="326" font-size="16" fill="#9c9c9c">1,536 × 1,536 = 2,359,296 numbers</text>
+<text x="585" y="304" font-size="18" font-weight="700" fill="#efefef">A, trained</text><text x="585" y="326" font-size="16" fill="#9c9c9c">1,536 × 16</text>
+<text x="860" y="188" font-size="18" font-weight="700" fill="#efefef">B, trained</text><text x="860" y="210" font-size="16" fill="#9c9c9c">16 × 1,536</text>
+<text x="860" y="260" font-size="18" font-weight="700" fill="#efefef">49,152 trained numbers</text><text x="860" y="282" font-size="16" fill="#9c9c9c">2.1 % of this layer</text>
+</svg>
