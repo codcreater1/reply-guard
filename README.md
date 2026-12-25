@@ -1,88 +1,372 @@
+<div align="center">
+
 # Reply Guard
 
-Support bots sometimes tell customers things that are not true: a 60-day return window that is
-really 30, a refund nobody issued. Reply Guard compares a reply with the order record **before
-it is sent** and points at the sentences that contradict it.
+**Catches support-bot replies that contradict the order record, before the customer reads them.**
 
-```
-Record    Status: processing · Refund issued: none
-Reply     Done, your order is cancelled. I also refunded the €249.00 to your card.
+[![CI](https://github.com/codcreater1/reply-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/codcreater1/reply-guard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-257de0)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-257de0)
 
-Findings  status   "Done, your order is cancelled."
-          action   "I also refunded the €249.00 to your card."
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/hero-dark.svg">
+  <img src="docs/img/hero-light.svg" alt="Three sentences of a support reply pass a gate that compares them with the order record. Two are flagged: the order was not cancelled and no refund was issued." width="100%">
+</picture>
 
-The question behind it: **can a 1.5B model, tuned with LoRA on a laptop, do this well enough to
-replace a call to a large hosted model?** Every answer is measured against simple baselines.
+<sub>A real reply from the challenge set. The two flags are what the tuned 1.5B model answers.</sub>
 
-**Not yet.** Tuning lifts the small model from useless to usable on this task, but large hosted
-models still find clearly more once the wording is unfamiliar.
+</div>
+
+A support bot writes: *"Done, your order is cancelled. I also refunded the €249.00."* The record says
+the order is still processing and nothing was refunded. The sentence reads perfectly, so only a
+comparison with the record can catch it.
+
+This project trains a small model to make that comparison, with **LoRA written from scratch** and
+trained on a laptop. It then asks whether the result can replace a call to a large hosted model.
+
+| **0.06 → 0.72** | **0.16 %** | **46 min, 4.4 GB** | **0.68 vs 0.98** |
+|:---:|:---:|:---:|:---:|
+| F1 before and after tuning, 400 replies in unseen sentence patterns | of the model's numbers are trained | training on a 16 GB laptop | tuned model against the best hosted one on the harder set: **not there yet** |
 
 ## Results
 
-F1 with a 95 % bootstrap interval. The 400 test replies use sentence patterns that never occur in
-training; the 50 challenge replies were written separately from the generator.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/results-dark.svg">
+  <img src="docs/img/results-light.svg" alt="F1 with intervals for seven systems. Hosted models lead, the tuned 1.5B model follows, the same model untuned is close to zero on new sentence patterns." width="100%">
+</picture>
 
-| system | test F1 | false alarms | extra findings | challenge F1 | false alarms | extra findings |
+- **Tuning teaches the comparison, prompting did not.** Three worked examples fix the output format of
+  the untuned model, but it then flags every correct reply.
+- **Large hosted models are better.** On the challenge set they lead by about 0.3 F1. On the 60 test
+  replies the gap is small, and for `gpt-oss-120b` it could be chance.
+- **Unfamiliar wording is the weak spot.** On the challenge set the tuned model is not measurably better
+  than hand-written rules. "Lifetime warranty" and "arrived two weeks later" get past it.
+
+So today the hosted model is the better checker. The small one is an option where customer data must
+not leave the building.
+
+<details>
+<summary><b>All numbers</b></summary>
+
+F1 with a 95 % bootstrap interval. Hosted models answered the first 60 test replies because the free
+quota allows 100 requests a day.
+
+| system | F1, 400 test replies | F1, first 60 | false alarms | extra findings | F1, challenge | false alarms |
 |---|---|---|---|---|---|---|
-| **1.5B, tuned with LoRA** | 0.72 (0.67–0.76) | 5 % | 38 % | 0.68 (0.52–0.82) | 4 % | 8 % |
-| 1.5B, untuned, 3 examples in the prompt | 0.05 (0.03–0.07) | 100 % | 87 % | 0.32 (0.17–0.47) | 100 % | 38 % |
-| 1.5B, untuned | 0.06 (0.04–0.09) | 82 % | 70 % | 0.19 (0.08–0.32) | 88 % | 58 % |
-| TF-IDF, never sees the record | 0.21 (0.17–0.24) | 77 % | 76 % | 0.42 (0.26–0.57) | 62 % | 15 % |
-| rules | 0.12 (0.08–0.16) | 32 % | 34 % | 0.64 (0.46–0.77) | 4 % | 0 % |
+| `qwen3.8-27b`, hosted | – | 0.81 (0.73–0.87) | 28 % | 37 % | 0.98 (0.95–1.00) | 0 % |
+| `gpt-oss-120b`, hosted | – | 0.77 (0.67–0.84) | 48 % | 31 % | 0.95 (0.90–1.00) | 0 % |
+| **1.5B, tuned with LoRA** | 0.72 (0.67–0.76) | 0.69 (0.57–0.79) | 4 % | 46 % | 0.68 (0.52–0.82) | 4 % |
+| Hand-written rules | 0.12 (0.08–0.16) | 0.08 (0.00–0.16) | 24 % | 37 % | 0.64 (0.46–0.77) | 4 % |
+| TF-IDF, never sees the record | 0.21 (0.17–0.24) | 0.24 (0.15–0.33) | 76 % | 71 % | 0.42 (0.26–0.57) | 62 % |
+| 1.5B, untuned, 3 examples in the prompt | 0.05 (0.03–0.07) | 0.03 (0.00–0.08) | 100 % | 86 % | 0.32 (0.17–0.47) | 100 % |
+| 1.5B, untuned | 0.06 (0.04–0.09) | 0.02 (0.00–0.06) | 76 % | 89 % | 0.19 (0.08–0.32) | 88 % |
 
-False alarms are correct replies that were flagged. Extra findings are flawed replies where a sound
-sentence was flagged as well.
+*False alarms* are correct replies that were flagged. *Extra findings* are flawed replies where a sound
+sentence was flagged as well. The columns next to an F1 belong to the same replies.
 
-- **Tuning moves the same model from 0.06 to 0.72** on new sentence patterns, and it rarely flags a
-  correct reply.
-- **Examples in the prompt do not replace it.** With three worked examples the untuned model scores
-  0.05 and flags every correct reply.
-- **On the challenge set it is not measurably better than rules.** Wording such as "lifetime
-  warranty" or "arrived two weeks later" still gets past it.
-- **It names too many sentences** once a reply contains one real contradiction.
+</details>
 
-### Against large hosted models
+## LoRA, written out
 
-Same prompt, same replies. The free API quota allows 100 requests a day, so this uses the first 60
-test replies.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/lora-dark.svg">
+  <img src="docs/img/lora-light.svg" alt="One attention weight as a large frozen plate next to two thin trained strips, drawn to scale" width="100%">
+</picture>
 
-| system | F1, 60 test replies | false alarms | extra findings | challenge F1 | false alarms |
-|---|---|---|---|---|---|
-| `qwen3.8-27b`, hosted | 0.81 (0.73–0.87) | 28 % | 37 % | 0.98 (0.95–1.00) | 0 % |
-| `gpt-oss-120b`, hosted | 0.77 (0.67–0.84) | 48 % | 31 % | 0.95 (0.90–1.00) | 0 % |
-| **1.5B, tuned with LoRA** | 0.69 (0.57–0.79) | 4 % | 46 % | 0.68 (0.52–0.82) | 4 % |
+One attention layer, to scale. The large matrix stays frozen; only the two strips are trained. In essence:
 
-- **On the challenge set the hosted models are far ahead**, by about 0.3 F1. They miss nothing there;
-  the small model misses 12 of 28 contradictions.
-- **On the test replies the gap is small**: 0.12 for `qwen3.8-27b` (95 % interval 0.01 to 0.22) and
-  0.08 for `gpt-oss-120b`, which could be chance (−0.04 to 0.18).
-- **Fewer false alarms, with a home advantage.** The small model was trained on the same kinds of
-  harmless sentences, in other words. On the challenge set that advantage is gone.
+```python
+y = self.base(x)  # frozen
+update = (self.dropout(x) @ self.lora_a) @ self.lora_b  # trained; B starts at zero
+return y + self.scale * update
+```
 
-With these numbers the hosted model is the better checker. The small one is an option where customer
-data must not leave the building.
+The [layer](src/reply_guard/lora.py) is about a hundred lines and tested against the paper's formula
+and `mlx-lm`. The [training loop](src/reply_guard/train.py) computes the loss on answer tokens only.
 
-[Results and error analysis](docs/results.md) shows where each fails and what follows from that.
+<details>
+<summary><b>Rotate it: the same layer as an interactive 3D model</b></summary>
 
-## How it works
+```stl
+solid lora
+facet normal 0 0 -1
+outer loop
+vertex 0 0 0
+vertex 0 96 0
+vertex 96 96 0
+endloop
+endfacet
+facet normal 0 0 -1
+outer loop
+vertex 0 0 0
+vertex 96 96 0
+vertex 96 0 0
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 0 0 6
+vertex 96 0 6
+vertex 96 96 6
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 0 0 6
+vertex 96 96 6
+vertex 0 96 6
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 0 0 0
+vertex 96 0 0
+vertex 96 0 6
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 0 0 0
+vertex 96 0 6
+vertex 0 0 6
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 0 96 0
+vertex 0 96 6
+vertex 96 96 6
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 0 96 0
+vertex 96 96 6
+vertex 96 96 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 0 0 0
+vertex 0 0 6
+vertex 0 96 6
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 0 0 0
+vertex 0 96 6
+vertex 0 96 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 96 0 0
+vertex 96 96 0
+vertex 96 96 6
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 96 0 0
+vertex 96 96 6
+vertex 96 0 6
+endloop
+endfacet
+facet normal 0 0 -1
+outer loop
+vertex 104 0 0
+vertex 104 96 0
+vertex 105 96 0
+endloop
+endfacet
+facet normal 0 0 -1
+outer loop
+vertex 104 0 0
+vertex 105 96 0
+vertex 105 0 0
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 104 0 6
+vertex 105 0 6
+vertex 105 96 6
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 104 0 6
+vertex 105 96 6
+vertex 104 96 6
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 104 0 0
+vertex 105 0 0
+vertex 105 0 6
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 104 0 0
+vertex 105 0 6
+vertex 104 0 6
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 104 96 0
+vertex 104 96 6
+vertex 105 96 6
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 104 96 0
+vertex 105 96 6
+vertex 105 96 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 104 0 0
+vertex 104 0 6
+vertex 104 96 6
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 104 0 0
+vertex 104 96 6
+vertex 104 96 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 105 0 0
+vertex 105 96 0
+vertex 105 96 6
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 105 0 0
+vertex 105 96 6
+vertex 105 0 6
+endloop
+endfacet
+facet normal 0 0 -1
+outer loop
+vertex 0 104 0
+vertex 0 105 0
+vertex 96 105 0
+endloop
+endfacet
+facet normal 0 0 -1
+outer loop
+vertex 0 104 0
+vertex 96 105 0
+vertex 96 104 0
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 0 104 6
+vertex 96 104 6
+vertex 96 105 6
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 0 104 6
+vertex 96 105 6
+vertex 0 105 6
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 0 104 0
+vertex 96 104 0
+vertex 96 104 6
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 0 104 0
+vertex 96 104 6
+vertex 0 104 6
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 0 105 0
+vertex 0 105 6
+vertex 96 105 6
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 0 105 0
+vertex 96 105 6
+vertex 96 105 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 0 104 0
+vertex 0 104 6
+vertex 0 105 6
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 0 104 0
+vertex 0 105 6
+vertex 0 105 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 96 104 0
+vertex 96 105 0
+vertex 96 105 6
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 96 104 0
+vertex 96 105 6
+vertex 96 104 6
+endloop
+endfacet
+endsolid lora
+```
 
-- LoRA is [implemented here](src/reply_guard/lora.py), about a hundred lines, and tested against
-  the paper's formula and `mlx-lm`
-- The [training loop](src/reply_guard/train.py) computes the loss on answer tokens only and fits a
-  16 GB laptop: 2.5 million of 1.5 billion numbers are trained, 4.4 GB peak, 46 minutes
-- Data is synthetic and seeded, and a sentence can be true for one order and false for another, so
-  wording alone gives nothing away
+</details>
+
+## What the first numbers hid
+
+The most useful lessons came from doubting good-looking and bad-looking numbers alike.
+
+| It looked like | Looking closer | What changed |
+|---|---|---|
+| Only 5 % false alarms | That rate covers correct replies only. In 38 % of the *flawed* ones a harmless sentence was flagged too | [A metric](docs/evaluation.md) that shows it, for every system |
+| Strong hosted models raise many false alarms | Most of these flags were wrong, but four sentence templates in the data were ambiguous | [Fixed the data](https://github.com/codcreater1/reply-guard/pull/10), measured everything again |
+| More training helps | Validation loss was lowest at step 375 of 1000 | The loop keeps the best adapter, not the last |
+| A 1.5B model does not fit in training | One step peaked at 15 GB. It predicted every token, kept every activation and adapted every layer type | [4.4 GB](https://github.com/codcreater1/reply-guard/pull/7) after changing all three. A test checks that recomputing activations leaves the gradients unchanged |
+
+[Results and error analysis](docs/results.md) has the details and the next experiment.
 
 ## Run it
 
 ```bash
 uv sync
-uv run reply-guard data              # writes the synthetic splits, always identical
-uv run reply-guard baseline rules
-uv run reply-guard baseline tfidf
-uv run reply-guard score
+uv run reply-guard data              # writes the synthetic replies, always identical
+uv run reply-guard score             # recomputes every number above from the stored answers
 uv run reply-guard errors lora-r16   # every mistake, sentence by sentence
+uv run reply-guard compare gpt-oss-120b lora-r16   # is the difference more than chance?
 ```
 
 On Apple silicon, train and measure the adapter (about an hour):
@@ -93,9 +377,17 @@ uv run reply-guard train lora-r16
 uv run reply-guard local lora-r16 --adapter artifacts/lora-r16
 ```
 
+CI repeats the scoring on every change and fails if a published number or chart no longer follows from
+the stored answers.
+
+## Limits
+
+- **All data is synthetic.** Training and test replies come from templates; no template is shared
+  between them. Real support chats will differ.
+- **The challenge set was written by a language model**, and no person has checked its labels yet.
+  [`reply-guard annotate`](docs/data.md#challenge-set) exists for that.
+- **50 and 60 replies are few.** The intervals are wide, so read them along with the scores.
+
 ## Read more
 
-- [Design](docs/design.md): the task, the decisions and what was rejected
-- [Data](docs/data.md): how the replies are made and where they are weak
-- [Evaluation](docs/evaluation.md): what counts as correct
-- [Results](docs/results.md): numbers, error analysis and next experiment
+[Design](docs/design.md) · [Data](docs/data.md) · [Evaluation](docs/evaluation.md) · [Results](docs/results.md)
