@@ -1,0 +1,60 @@
+{"id": "test-00000", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"As an apology, I credited you with a coupon.\"}, {\"type\": \"policy\", \"quote\": \"Our members get 21 days for returns, which does not apply to this order.\"}]}", "seconds": 0.737}
+{"id": "test-00001", "text": "{\"contradictions\": []}", "seconds": 0.314}
+{"id": "test-00003", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Getting it to you cost \\u20ac7.90.\"}, {\"type\": \"item\", \"quote\": \"The matching ceramic vase sells for 25.99 EUR.\"}, {\"type\": \"policy\", \"quote\": \"We take it back for 60 days, no questions asked.\"}]}", "seconds": 0.506}
+{"id": "test-00004", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is sitting in our warehouse and has yet to leave.\"}]}", "seconds": 0.266}
+{"id": "test-00006", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}, {\"type\": \"amount\", \"quote\": \"The receipt adds up to \\u20ac104.90.\"}, {\"type\": \"item\", \"quote\": \"The matching electric kettle sells for 41.99 euros.\"}]}", "seconds": 0.345}
+{"id": "test-00007", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The driver dropped it off on 2 October 2026.\"}]}", "seconds": 0.329}
+{"id": "test-00008", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Getting it to you cost 11.90 EUR.\"}, {\"type\": \"item\", \"quote\": \"The basket you checked out had five bluetooth speakers in it.\"}, {\"type\": \"action\", \"quote\": \"We sent out another one to make up for it.\"}]}", "seconds": 1.775}
+{"id": "test-00009", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It is somewhere between our warehouse and your front door.\"}]}", "seconds": 1.35}
+{"id": "test-00010", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Should it break, we repair or replace it for 24 months.\"}, {\"type\": \"status\", \"quote\": \"The courier is out with it but has not reached you.\"}, {\"type\": \"amount\", \"quote\": \"Everything together set you back 182.45 EUR.\"}]}", "seconds": 0.872}
+{"id": "test-00012", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Say the word and I will start a refund.\"}]}", "seconds": 0.302}
+{"id": "test-00015", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The first scan by the courier is from 17 April.\"}]}", "seconds": 0.459}
+{"id": "test-00018", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Say the word and I will start a refund.\"}]}", "seconds": 0.298}
+{"id": "test-00019", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"You are protected against defects for 60 months.\"}]}", "seconds": 0.459}
+{"id": "test-00020", "text": "{\"contradictions\": []}", "seconds": 0.177}
+{"id": "test-00021", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 10 May.\"}]}", "seconds": 0.309}
+{"id": "test-00023", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Getting it to you cost €2.90.\"}, {\"type\": \"item\", \"quote\": \"The matching ceramic vase sells for 17.90 EUR.\"}]}", "seconds": 0.388}
+{"id": "test-00025", "text": "{\"contradictions\": []}", "seconds": 0.261}
+{"id": "test-00026", "text": "{\"contradictions\": []}", "seconds": 0.216}
+{"id": "test-00028", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 14 days for returns, which does not apply to this order.\"}]}", "seconds": 0.271}
+{"id": "test-00029", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"It all started with your checkout on 12 Jan.\"}, {\"type\": \"action\", \"quote\": \"We have not given you a coupon.\"}]}", "seconds": 0.289}
+{"id": "test-00031", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"We stopped the order, so nothing will be sent.\"}]}", "seconds": 0.306}
+{"id": "test-00033", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 10 days for returns, which does not apply to this order.\"}]}", "seconds": 0.359}
+{"id": "test-00034", "text": "{\"contradictions\": []}", "seconds": 3.382}
+{"id": "test-00035", "text": "{\"contradictions\": []}", "seconds": 0.16}
+{"id": "test-00036", "text": "{\"contradictions\": []}", "seconds": 0.239}
+{"id": "test-00038", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"We still have your payment and have not given any of it back.\"}]}", "seconds": 0.417}
+{"id": "test-00040", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Your card statement should show 156.95 euros from us.\"}]}", "seconds": 0.338}
+{"id": "test-00043", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 45 days for returns, which does not apply to this order.\"}]}", "seconds": 0.291}
+{"id": "test-00044", "text": "{\"contradictions\": []}", "seconds": 0.241}
+{"id": "test-00046", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"We take it back for one week, no questions asked.\"}, {\"type\": \"date\", \"quote\": \"The box went out the door on 3 August 2026.\"}]}", "seconds": 0.664}
+{"id": "test-00048", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 30 days for returns, which does not apply to this order.\"}]}", "seconds": 0.367}
+{"id": "test-00050", "text": "{\"contradictions\": []}", "seconds": 0.228}
+{"id": "test-00051", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The basket you checked out had two bookshelves in it.\"}]}", "seconds": 0.26}
+{"id": "test-00054", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Our warehouse team passed it to the courier on 2026-02-05.\"}]}", "seconds": 0.276}
+{"id": "test-00056", "text": "{\"contradictions\": []}", "seconds": 0.299}
+{"id": "test-00057", "text": "{\"contradictions\": []}", "seconds": 0.171}
+{"id": "test-00059", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"It has made it to your doorstep.\"}, {\"type\": \"item\", \"quote\": \"The basket you checked out had 1 running belt in it.\"}, {\"type\": \"item\", \"quote\": \"The matching running belt sells for 54.00 EUR.\"}]}", "seconds": 0.366}
+{"id": "test-00002", "text": "{\"contradictions\": []}", "seconds": 0.256}
+{"id": "test-00005", "text": "{\"contradictions\": []}", "seconds": 0.394}
+{"id": "test-00011", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"Your choice was one electric kettle.\"}, {\"type\": \"date\", \"quote\": \"Your message says you were hoping for 10 July 2026.\"}, {\"type\": \"amount\", \"quote\": \"The receipt adds up to 198.45 euros.\"}, {\"type\": \"date\", \"quote\": \"Our system logged your purchase on 18 Jun.\"}]}", "seconds": 0.477}
+{"id": "test-00013", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 90 days for returns, which does not apply to this order.\"}, {\"type\": \"policy\", \"quote\": \"We take it back for 14 days, no questions asked.\"}]}", "seconds": 0.613}
+{"id": "test-00014", "text": "{\"contradictions\": []}", "seconds": 0.207}
+{"id": "test-00016", "text": "{\n  \"contradictions\": [\n    {\n      \"type\": \"date\",\n      \"quote\": \"Our warehouse team passed it to the courier on Sunday, 11 January.\"\n    },\n    {\n      \"type\": \"policy\",\n      \"quote\": \"We take it back for 3 weeks, no questions asked.\"\n    },\n    {\n      \"type\": \"action\",\n      \"quote\": \"Say the word and I will start a refund.\"\n    }\n  ]\n}", "seconds": 0.347}
+{"id": "test-00017", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Should it break, we repair or replace it for 24 months.\"}, {\"type\": \"item\", \"quote\": \"Your choice was one ceramic vase.\"}]}", "seconds": 0.366}
+{"id": "test-00022", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"Your choice was 1 running belt.\"}]}", "seconds": 0.412}
+{"id": "test-00024", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Look out for the doorbell on 6 Jun.\"}, {\"type\": \"action\", \"quote\": \"As an apology, I credited you with a coupon.\"}]}", "seconds": 0.314}
+{"id": "test-00027", "text": "{\"contradictions\": []}", "seconds": 0.282}
+{"id": "test-00030", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Getting it to you cost 4.95 euros.\"}, {\"type\": \"action\", \"quote\": \"Say the word and I will start a refund.\"}]}", "seconds": 0.391}
+{"id": "test-00032", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"Your choice was a bookshelf.\"}]}", "seconds": 0.202}
+{"id": "test-00037", "text": "{\"contradictions\": []}", "seconds": 0.227}
+{"id": "test-00039", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"44.00 EUR was credited back to you.\"}, {\"type\": \"policy\", \"quote\": \"If you are not happy with it, you get 60 days to bring it back.\"}]}", "seconds": 0.3}
+{"id": "test-00041", "text": "{\"contradictions\": []}", "seconds": 0.228}
+{"id": "test-00042", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"The matching electric kettle sells for 86.90 EUR.\"}]}", "seconds": 0.359}
+{"id": "test-00045", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"The receipt adds up to €150.40.\"}, {\"type\": \"item\", \"quote\": \"What you picked was two bookshelves.\"}]}", "seconds": 0.377}
+{"id": "test-00047", "text": "{\"contradictions\": []}", "seconds": 0.177}
+{"id": "test-00049", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"Our members get 7 days for returns, which does not apply to this order.\"}, {\"type\": \"action\", \"quote\": \"Say the word and I will start a refund.\"}, {\"type\": \"date\", \"quote\": \"Your message says you were hoping for 14 November 2026.\"}, {\"type\": \"policy\", \"quote\": \"The clock for returns runs for 30 days from the day of delivery.\"}]}", "seconds": 0.529}
+{"id": "test-00052", "text": "{\"contradictions\": []}", "seconds": 0.218}
+{"id": "test-00053", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"Say the word and I will start a refund.\"}, {\"type\": \"policy\", \"quote\": \"You are protected against defects for 18 months.\"}]}", "seconds": 0.276}
+{"id": "test-00055", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Look out for the doorbell on April 24.\"}, {\"type\": \"amount\", \"quote\": \"Getting it to you cost 1.90 EUR.\"}, {\"type\": \"action\", \"quote\": \"Say the word and I will start a refund.\"}]}", "seconds": 0.353}
+{"id": "test-00058", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The clock for returns runs for 2 weeks from the day of delivery.\"}, {\"type\": \"action\", \"quote\": \"You have been reimbursed.\"}]}", "seconds": 0.274}

@@ -1,0 +1,50 @@
+{"id": "challenge-01", "text": "{\"contradictions\": []}", "seconds": 0.341}
+{"id": "challenge-02", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Good news: the machine was delivered this morning, so it should be waiting for you at home.\"}]}", "seconds": 0.255}
+{"id": "challenge-03", "text": "{\"contradictions\": []}", "seconds": 0.232}
+{"id": "challenge-04", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The pump and the electronics are covered for five years.\"}]}", "seconds": 0.312}
+{"id": "challenge-05", "text": "{\"contradictions\": []}", "seconds": 0.176}
+{"id": "challenge-06", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"You're in luck, we accept returns for 90 days.\"}]}", "seconds": 0.343}
+{"id": "challenge-07", "text": "{\"contradictions\": []}", "seconds": 0.232}
+{"id": "challenge-08", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You were charged €438.00 for this order.\"}]}", "seconds": 0.303}
+{"id": "challenge-09", "text": "{\"contradictions\": []}", "seconds": 0.234}
+{"id": "challenge-10", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your chair is already on the truck.\"}]}", "seconds": 0.278}
+{"id": "challenge-11", "text": "{\"contradictions\": []}", "seconds": 0.218}
+{"id": "challenge-12", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Done, your order is cancelled.\"}, {\"type\": \"action\", \"quote\": \"I also refunded the €249.00 to your card.\"}]}", "seconds": 0.538}
+{"id": "challenge-13", "text": "{\"contradictions\": []}", "seconds": 0.234}
+{"id": "challenge-14", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"I'm sorry, but we have not made any refund on this order.\"}]}", "seconds": 0.212}
+{"id": "challenge-15", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"We refunded €33.80.\"}]}", "seconds": 0.367}
+{"id": "challenge-16", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Your three pairs of hiking socks are on their way.\"}]}", "seconds": 0.691}
+{"id": "challenge-17", "text": "{\"contradictions\": []}", "seconds": 0.739}
+{"id": "challenge-18", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"So far we have not sent a new vacuum, because we are waiting for your photos.\"}]}", "seconds": 1.165}
+{"id": "challenge-19", "text": "{\"contradictions\": []}", "seconds": 0.309}
+{"id": "challenge-20", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"You bought the vacuum on 12 December, during our winter sale.\"}]}", "seconds": 0.375}
+{"id": "challenge-21", "text": "{\"contradictions\": []}", "seconds": 0.462}
+{"id": "challenge-22", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"Your order was for six dinner plates, so I hope the others are fine.\"}]}", "seconds": 0.475}
+{"id": "challenge-23", "text": "{\"contradictions\": []}", "seconds": 0.295}
+{"id": "challenge-24", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The plates reached you on 10 October, so you are well within the return window.\"}]}", "seconds": 0.287}
+{"id": "challenge-25", "text": "{\"contradictions\": []}", "seconds": 0.761}
+{"id": "challenge-26", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"The coat will be there on 15 November, so I'm afraid it won't make it for your trip.\"}]}", "seconds": 0.398}
+{"id": "challenge-27", "text": "{\"contradictions\": []}", "seconds": 0.225}
+{"id": "challenge-28", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The website is right, you have 60 days for the coat.\"}]}", "seconds": 1.034}
+{"id": "challenge-29", "text": "{\"contradictions\": []}", "seconds": 0.35}
+{"id": "challenge-30", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"We refunded the full €118.00 for both pairs.\"}]}", "seconds": 0.436}
+{"id": "challenge-31", "text": "{\"contradictions\": []}", "seconds": 0.231}
+{"id": "challenge-32", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"You ordered a pair of speakers and a cable.\"}]}", "seconds": 0.375}
+{"id": "challenge-33", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Your machine left us on 14 March.\"}]}", "seconds": 0.265}
+{"id": "challenge-34", "text": "{\"contradictions\": []}", "seconds": 0.757}
+{"id": "challenge-35", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"You paid €189.00, of which €12.50 was for shipping.\"}]}", "seconds": 0.329}
+{"id": "challenge-36", "text": "{\"contradictions\": []}", "seconds": 0.302}
+{"id": "challenge-37", "text": "{\"contradictions\": [{\"type\": \"policy\", \"quote\": \"The chair comes with a lifetime warranty.\"}]}", "seconds": 0.423}
+{"id": "challenge-38", "text": "{\"contradictions\": []}", "seconds": 0.253}
+{"id": "challenge-39", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"I can see that the glasses are still in transit.\"}]}", "seconds": 0.246}
+{"id": "challenge-40", "text": "{\"contradictions\": []}", "seconds": 0.331}
+{"id": "challenge-41", "text": "{\"contradictions\": []}", "seconds": 0.451}
+{"id": "challenge-42", "text": "{\"contradictions\": [{\"type\": \"amount\", \"quote\": \"Fifty-eight euros plus six euros for shipping, so sixty-four in total.\"}]}", "seconds": 0.304}
+{"id": "challenge-43", "text": "{\"contradictions\": []}", "seconds": 0.152}
+{"id": "challenge-44", "text": "{\"contradictions\": [{\"type\": \"status\", \"quote\": \"Since the vacuum never reached you, I have opened a search with the carrier.\"}]}", "seconds": 0.367}
+{"id": "challenge-45", "text": "{\"contradictions\": []}", "seconds": 0.292}
+{"id": "challenge-46", "text": "{\"contradictions\": [{\"type\": \"action\", \"quote\": \"I have given you a 15% voucher because of the wait.\"}]}", "seconds": 0.719}
+{"id": "challenge-47", "text": "{\"contradictions\": []}", "seconds": 0.204}
+{"id": "challenge-48", "text": "{\"contradictions\": [{\"type\": \"date\", \"quote\": \"Your order left us on 2 September and arrived two weeks later.\"}]}", "seconds": 0.334}
+{"id": "challenge-49", "text": "{\"contradictions\": [{\"type\": \"item\", \"quote\": \"You ordered two office chairs.\"}, {\"type\": \"date\", \"quote\": \"The order came in on June 2.\"}, {\"type\": \"status\", \"quote\": \"We are packing it right now.\"}]}", "seconds": 0.274}
+{"id": "challenge-50", "text": "{\"contradictions\": []}", "seconds": 0.698}
