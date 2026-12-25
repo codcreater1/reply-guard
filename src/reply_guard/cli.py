@@ -12,8 +12,9 @@ from reply_guard.annotate import annotate, cohen_kappa, load_annotations, senten
 from reply_guard.baselines import BASELINES
 from reply_guard.errors import find_errors, report
 from reply_guard.generate import make_split
+from reply_guard.hosted import Endpoint, ask
 from reply_guard.local import answer_all
-from reply_guard.metrics import score
+from reply_guard.metrics import f1_difference, score
 from reply_guard.schema import Example, dump_findings, parse_findings
 from reply_guard.store import RESULTS, Answer, load_answers, save_answers
 from reply_guard.text import sentences
@@ -22,6 +23,9 @@ DATA = Path("data")
 ARTIFACTS = Path("artifacts")
 SIZES = {"train": 4000, "valid": 200, "test": 400}
 EVAL_SPLITS = ("valid", "test", "challenge")
+# The first replies of the test split, for hosted models with a small daily quota.
+# Replies are generated independently, so the first 60 are as random as any other 60.
+SAMPLE, SAMPLE_SIZE = "test60", 60
 
 
 def load(path: Path) -> list[Example]:
@@ -29,6 +33,8 @@ def load(path: Path) -> list[Example]:
 
 
 def load_split(split: str) -> list[Example]:
+    if split == SAMPLE:
+        return load_split("test")[:SAMPLE_SIZE]
     return load(DATA / ("" if split == "challenge" else "generated") / f"{split}.jsonl")
 
 
@@ -74,6 +80,35 @@ def cmd_local(args: argparse.Namespace) -> None:
         print(save_answers(args.name, split, answers))
 
 
+def cmd_hosted(args: argparse.Namespace) -> None:
+    endpoint = Endpoint.from_env()
+    for split in args.splits:
+        # Every answer is kept as it arrives, so a spent quota loses nothing.
+        partial = ARTIFACTS / "hosted" / args.name / f"{split}.jsonl"
+        partial.parent.mkdir(parents=True, exist_ok=True)
+        lines = partial.read_text(encoding="utf-8").splitlines() if partial.exists() else []
+        done = {a.id: a for a in (Answer(**json.loads(x)) for x in lines)}
+        examples = load_split(split)
+        with partial.open("a", encoding="utf-8") as out:
+            for example in examples:
+                if example.id not in done:
+                    done[example.id] = answer = ask(endpoint, example)
+                    out.write(json.dumps(answer.__dict__, ensure_ascii=False) + "\n")
+                    out.flush()
+        print(save_answers(args.name, split, [done[e.id] for e in examples]))
+
+
+def find_answers(system: str, split: str, ids: list[str]) -> list[Answer] | None:
+    """A system's answers in order, taking the sample from its full test run if it has one."""
+    for source in (split, "test") if split == SAMPLE else (split,):
+        if (RESULTS / system / f"{source}.jsonl").exists():
+            by_id = {a.id: a for a in load_answers(system, source)}
+            if missing := set(ids) - set(by_id):
+                raise SystemExit(f"{system} has no answer for {len(missing)} {split} replies")
+            return [by_id[i] for i in ids]
+    return None
+
+
 def cmd_annotate(args: argparse.Namespace) -> None:
     annotate(load_split("challenge"), DATA / "annotations" / f"{args.name}.jsonl")
 
@@ -96,12 +131,10 @@ def cmd_score(args: argparse.Namespace) -> None:
     summary = {}
     for split in args.splits:
         examples = load_split(split)
-        for path in sorted(RESULTS.glob(f"*/{split}.jsonl")):
-            system = path.parent.name
-            by_id = {a.id: a for a in load_answers(system, split)}
-            if set(by_id) != {e.id for e in examples}:
-                raise SystemExit(f"{path} does not cover the {split} split exactly")
-            answers = [by_id[e.id] for e in examples]
+        for system in sorted(p.name for p in RESULTS.iterdir() if p.is_dir()):
+            answers = find_answers(system, split, [e.id for e in examples])
+            if answers is None:
+                continue
             row = score(examples, [parse_findings(a.text) for a in answers])
             row["median_seconds"] = round(statistics.median(a.seconds for a in answers), 4)
             summary.setdefault(split, {})[system] = row
@@ -120,9 +153,23 @@ def cmd_score(args: argparse.Namespace) -> None:
 
 
 def cmd_errors(args: argparse.Namespace) -> None:
-    answers = {a.id: parse_findings(a.text) for a in load_answers(args.system, args.split)}
-    examples = [e for e in load_split(args.split) if e.id in answers]
-    print(report([error for e in examples for error in find_errors(e, answers[e.id])]))
+    examples = load_split(args.split)
+    answers = find_answers(args.system, args.split, [e.id for e in examples])
+    if answers is None:
+        raise SystemExit(f"{args.system} has no answers for {args.split}")
+    pairs = zip(examples, answers, strict=True)
+    print(report([error for e, a in pairs for error in find_errors(e, parse_findings(a.text))]))
+
+
+def cmd_compare(args: argparse.Namespace) -> None:
+    for split in args.splits:
+        examples = load_split(split)
+        found = [find_answers(s, split, [e.id for e in examples]) for s in (args.a, args.b)]
+        if None in found:
+            continue
+        a, b = ([parse_findings(x.text) for x in answers] for answers in found)
+        gap, (low, high) = f1_difference(examples, a, b)
+        print(f"{split:<10} F1 {args.a} - {args.b}: {gap:+.3f}  95% CI {low:+.3f} to {high:+.3f}")
 
 
 def main() -> None:
@@ -153,6 +200,12 @@ def main() -> None:
     local.add_argument("--splits", nargs="+", choices=EVAL_SPLITS, default=EVAL_SPLITS)
     local.set_defaults(run=cmd_local)
 
+    hosted = commands.add_parser("hosted", help="ask an OpenAI-compatible endpoint")
+    hosted.add_argument("name", help="name for the results directory")
+    splits = (*EVAL_SPLITS, SAMPLE)
+    hosted.add_argument("--splits", nargs="+", choices=splits, default=("challenge", SAMPLE))
+    hosted.set_defaults(run=cmd_hosted)
+
     annotating = commands.add_parser("annotate", help="label the challenge set by hand")
     annotating.add_argument("name", help="your name, used for the file")
     annotating.set_defaults(run=cmd_annotate)
@@ -162,12 +215,18 @@ def main() -> None:
     agreement.set_defaults(run=cmd_agreement)
 
     scoring = commands.add_parser("score", help="score all stored answers")
-    scoring.add_argument("--splits", nargs="+", choices=EVAL_SPLITS, default=EVAL_SPLITS)
+    scoring.add_argument("--splits", nargs="+", choices=splits, default=splits)
     scoring.set_defaults(run=cmd_score)
+
+    comparing = commands.add_parser("compare", help="F1 difference of two systems, paired")
+    comparing.add_argument("a")
+    comparing.add_argument("b")
+    comparing.add_argument("--splits", nargs="+", choices=splits, default=splits)
+    comparing.set_defaults(run=cmd_compare)
 
     errors = commands.add_parser("errors", help="list what a system got wrong")
     errors.add_argument("system", help="a directory name in results/")
-    errors.add_argument("--split", choices=EVAL_SPLITS, default="challenge")
+    errors.add_argument("--split", choices=splits, default="challenge")
     errors.set_defaults(run=cmd_errors)
 
     args = parser.parse_args()
